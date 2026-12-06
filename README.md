@@ -23,9 +23,10 @@ robe, boxer briefs, shapewear, ...). Source file hashes are in `data/manifest.js
 | BM25, multi-field (ElasticSearch query) | 0.900 | 81.1% | 6.0% |
 | **BM25 + LightGBM LambdaRank reranker** | **0.908** | **82.9%** | **5.1%** |
 
-* Reranker vs multi-field BM25: NDCG@10 +0.0078, 95% bootstrap CI
-  [+0.0006, +0.0152]; better on 66 queries, worse on 51. A small but real gain;
-  the drop in irrelevant results is not significant (CI crosses 0).
+* Reranker vs offline multi-field BM25: NDCG@10 +0.0078, 95% bootstrap CI
+  [+0.0006, +0.0152]; better on 66 queries, worse on 51. Against live
+  ElasticSearch BM25 the gain is not significant (section 6), so treat it as
+  small and uncertain. The drop in irrelevant results is not significant either.
 * Strongest features: query-term coverage, relative BM25 within the result
   set, character n-gram title similarity, plus fashion rules (gender and
   kids/adult mismatch, plus-size and multi-pack match).
@@ -108,8 +109,27 @@ is the multi-field query (title^3, brand^2, bullets, description^0.5).
 `src/es_eval.py` bulk-loads the catalog, runs every test query against the live
 cluster and reranks ElasticSearch's results with the LightGBM model.
 
-ES live-run results: **pending** (`aws/user_data.sh` runs ElasticSearch 8.15 on
-a temporary EC2 instance).
+**Live run** (ElasticSearch 8.15.3, single node on a temporary EC2
+c7i.2xlarge, `aws/user_data.sh`; full results in `outputs/es_metrics.json`):
+
+| Metric | Value |
+|---|---|
+| Products indexed | 16,637 in 2.8 s (bulk API) |
+| Search latency, top-100 | p50 5.9 ms, p95 9.3 ms |
+| Exact products found in top 10 / 50 / 100 | 21.6% / 42.2% / 51.0% |
+| NDCG@10, ElasticSearch BM25 | 0.902 |
+| NDCG@10, ElasticSearch BM25 + LambdaRank rerank | 0.908 |
+| Agreement with offline BM25 scores (Spearman) | 0.976 |
+
+* Against **live** ElasticSearch, the reranker gain is +0.0068 NDCG@10 with a
+  95% CI of [-0.0020, +0.0158]: **not significant**. ElasticSearch's own BM25
+  (0.902) is slightly stronger than the offline BM25 (0.900) the reranker was
+  compared with above, which shrinks the gap. Read the reranker as a small,
+  uncertain gain, not a proven one.
+* The instance rebuilt the data from the same public files (checksums match
+  `data/manifest.json`) and retrained the reranker with its own library
+  versions (Python 3.9); that model scored 0.9085 vs 0.9077 here, so results
+  are close but not bit-identical across environments.
 
 ## Tableau
 
