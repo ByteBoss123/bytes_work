@@ -1,0 +1,60 @@
+{
+  "cutoff": "2017-07-01",
+  "train_orders": 154033,
+  "with_chosen_size": {
+    "test_orders": 38511,
+    "test_orders_known_item": 28830,
+    "best_rounds": 60,
+    "misfit_auc_model": 0.6685007345088918,
+    "misfit_auc_item_history": 0.6577544686020983,
+    "logloss_model": 0.6427242611452493,
+    "logloss_item_history": 0.66336284198635,
+    "direction_auc_small_vs_large_model": 0.9047859472042041,
+    "direction_auc_small_vs_large_item_history": 0.8899050241433033,
+    "misfit_auc_delta_ci95": [
+      0.006132358436900823,
+      0.015511446983562929
+    ],
+    "top_features": {
+      "item_small_share": 0.3234,
+      "item_large_share": 0.2707,
+      "item_n": 0.0906,
+      "item_fit_band": 0.0572,
+      "item_fit_height_in": 0.0542,
+      "item_fit_weight_lbs": 0.0479,
+      "size_vs_item": 0.0426,
+      "item_fit_cup_ord": 0.0366
+    }
+  },
+  "size_advice_top10pct": {
+    "misfit_rate_flagged": 0.5532431494970517,
+    "misfit_rate_all": 0.2635102323968089,
+    "lift": 2.099512965644333,
+    "item_history_top10pct_misfit_rate": 0.539568345323741
+  },
+  "profile_only": {
+    "test_orders": 38511,
+    "test_orders_known_item": 28830,
+    "best_rounds": 58,
+    "misfit_auc_model": 0.6443157576801285,
+    "misfit_auc_item_history": 0.6577544686020983,
+    "logloss_model": 0.6591763510613023,
+    "logloss_item_history": 0.66336284198635,
+    "direction_auc_small_vs_large_model": 0.8939659685679664,
+    "direction_auc_small_vs_large_item_history": 0.8899050241433033,
+    "misfit_auc_delta_ci95": [
+      -0.01755403923752127,
+      -0.009044784615482136
+    ],
+    "top_features": {
+      "item_small_share": 0.3117,
+      "item_large_share": 0.2928,
+      "item_n": 0.0959,
+      "item_fit_height_in": 0.0612,
+      "item_fit_band": 0.0612,
+      "item_fit_weight_lbs": 0.052,
+      "item_fit_cup_ord": 0.0461,
+      "item_size_mean": 0.0252
+    }
+  }
+}

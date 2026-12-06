@@ -1,0 +1,211 @@
+{
+  "identify": {
+    "type": "object",
+    "required": [
+      "type",
+      "userId",
+      "traits",
+      "timestamp"
+    ],
+    "properties": {
+      "type": {
+        "const": "identify"
+      },
+      "userId": {
+        "type": "string"
+      },
+      "timestamp": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "traits": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "bust_size": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "body_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "height_in": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "weight_lbs": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "Products Searched": {
+    "type": "object",
+    "required": [
+      "type",
+      "event",
+      "anonymousId",
+      "properties",
+      "timestamp"
+    ],
+    "properties": {
+      "type": {
+        "const": "track"
+      },
+      "event": {
+        "const": "Products Searched"
+      },
+      "anonymousId": {
+        "type": "string"
+      },
+      "timestamp": {
+        "type": "string"
+      },
+      "properties": {
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "properties": {
+          "query": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  "Product List Viewed": {
+    "type": "object",
+    "required": [
+      "type",
+      "event",
+      "properties"
+    ],
+    "properties": {
+      "type": {
+        "const": "track"
+      },
+      "event": {
+        "const": "Product List Viewed"
+      },
+      "properties": {
+        "type": "object",
+        "required": [
+          "list_id",
+          "products"
+        ],
+        "properties": {
+          "list_id": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "products": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "product_id",
+                "position"
+              ],
+              "properties": {
+                "product_id": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "Order Completed": {
+    "type": "object",
+    "required": [
+      "type",
+      "event",
+      "userId",
+      "properties",
+      "timestamp"
+    ],
+    "properties": {
+      "type": {
+        "const": "track"
+      },
+      "event": {
+        "const": "Order Completed"
+      },
+      "userId": {
+        "type": "string"
+      },
+      "timestamp": {
+        "type": "string"
+      },
+      "properties": {
+        "type": "object",
+        "required": [
+          "order_id",
+          "products"
+        ],
+        "properties": {
+          "order_id": {
+            "type": "string"
+          },
+          "products": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "product_id",
+                "category",
+                "size"
+              ],
+              "properties": {
+                "product_id": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "size": {
+                  "type": "number"
+                },
+                "fit_feedback": {
+                  "enum": [
+                    "small",
+                    "fit",
+                    "large"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

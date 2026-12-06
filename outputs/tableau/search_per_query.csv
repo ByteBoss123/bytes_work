@@ -1,0 +1,865 @@
+query_id,query,ranker,ndcg10,exact_at4,irrelevant_at4
+3802,36h bras for women,random,1.0,1.0,0.0
+3814,38 ddd push up bras for women,random,0.6765504115734582,0.25,0.0
+3990,3x boxer briefs for men big and tall,random,1.0,1.0,0.0
+17955,body wrappers padded bra,random,0.9052116356304492,0.75,0.25
+17972,bodysuit,random,0.8899541168509599,0.75,0.25
+17973,bodysuit for women,random,0.7510916729774054,0.5,0.5
+19052,boxer briefs men 6 inch,random,0.8101864508063013,0.75,0.0
+19053,boxer briefs spandex,random,0.9371166382005484,0.75,0.0
+19058,boxer shorts knit men goodthread,random,0.679571948778148,0.0,0.0
+19064,boxers with passport pocket,random,0.8493216086036078,0.75,0.0
+19165,boys boxer briefs size 4,random,0.8363737201414462,0.75,0.0
+19306,boys underwear,random,0.9216017310213248,1.0,0.0
+19351,bra lace,random,1.0,1.0,0.0
+19354,bra set wire free,random,1.0,1.0,0.0
+19360,bra without wire,random,1.0,1.0,0.0
+19472,bralettes,random,1.0,1.0,0.0
+19494,bras for women,random,1.0,1.0,0.0
+960,1-piece poly pjs,random,0.9239702799224409,1.0,0.0
+1382,100 cotton underwear without elastic high waist no chafing,random,0.3849386376653381,0.25,0.5
+1457,100% cotton underwear,random,0.6992397658388371,0.5,0.0
+2337,18 month ariel underwear,random,0.8556841396664562,0.5,0.0
+3176,28c bra,random,0.796069223768012,0.75,0.0
+3235,2t boy pajamas,random,0.9552009891550428,1.0,0.0
+4781,5t boys underwear,random,1.0,1.0,0.0
+4820,5xl underwear for men big and tall,random,0.6410457898283654,0.5,0.5
+6584,addison meadow pajama set,random,1.0,1.0,0.0
+10312,arm and bra fat workout,random,0.4385877263453504,0.25,0.25
+12717,baleaf men's underwear,random,0.7529610672737173,0.5,0.0
+12729,bali bras,random,1.0,1.0,0.0
+14579,bedhead pajamas asian print,random,0.7914767005923465,0.0,0.0
+15835,bikini underwear women,random,0.9580777588003656,1.0,0.0
+16378,black bodysuit,random,1.0,1.0,0.0
+16766,black robe hook,random,1.0,1.0,0.0
+18995,bowling boxer briefs,random,0.9162663520642992,0.25,0.0
+20281,buckle cutout bodysuit,random,0.6371885211309524,0.5,0.0
+20316,budweiser pajamas,random,0.4221141202862586,0.25,0.75
+20356,buffalo plaid pajamas,random,1.0,1.0,0.0
+21705,calvin klein underwear women thongs thick band,random,0.772837825180752,1.0,0.0
+25946,christmas lights pajamas,random,0.387039372385505,0.25,0.5
+25949,christmas lingerie ine,random,0.3342462045068264,0.25,0.75
+25996,christmas pjs for toddlers,random,0.9094245487194396,1.0,0.0
+28068,comfortable pajamas for women,random,1.0,1.0,0.0
+28098,comfy underwear,random,1.0,1.0,0.0
+29470,cotton jersey nightgowns for women,random,1.0,1.0,0.0
+31053,cute pajamas for teen girls,random,0.7183627972686238,1.0,0.0
+41196,fleece plaid boys pj bottoms,random,0.7218006105778676,0.0,0.0
+42883,fruit of the loom bralettes for women,random,0.8200684967613537,0.5,0.0
+45719,girls underwear size7,random,0.8750030224842721,0.5,0.0
+48629,halloween pajama pants men,random,0.7760740503766086,0.5,0.25
+48630,halloween pajamas adult,random,0.6530279269760504,0.0,0.0
+48640,halloween sexy bodysuit,random,0.7570237522137007,0.5,0.0
+48971,hanes ball hammock boxer brief,random,0.7112226603216006,0.5,0.0
+48972,hanes boxer briefs,random,0.8294342655561397,0.75,0.0
+48976,hanes bras for women wirefree,random,1.0,1.0,0.0
+48992,hanes ultimate comfortblend® t-shirt wirefree bra,random,1.0,1.0,0.0
+48993,hanes women's ultimate t-shirt soft foam underwire,random,0.5897160031419517,0.25,0.0
+24840,chantelle bras for women minimizer,random,0.7299059432058091,0.5,0.0
+25072,cheap corsets for women,random,1.0,1.0,0.0
+25216,cheetah kitty pjs,random,0.5003117427030849,0.25,0.25
+25516,child fitted pajamas beige,random,0.7047759458104121,0.5,0.0
+30313,cross front maternity bra,random,0.8199071140131523,0.5,0.0
+30314,cross front side buckle lace bras,random,1.0,1.0,0.0
+30592,cubu underwear,random,0.7310214250487547,0.0,0.0
+33804,disney pajama pants for women,random,1.0,1.0,0.0
+34347,dog christmas pajamas,random,0.7070384278108791,0.5,0.0
+34363,dog collar for boxer,random,0.918752830540385,0.75,0.0
+34489,dog pajamas,random,1.0,1.0,0.0
+35954,dunder mifflin robe grey,random,0.2743219040467674,0.0,0.75
+36715,edible underwear for women,random,0.5259428136290257,0.25,0.75
+37479,emerald corset waist,random,0.7680030135337057,0.5,0.0
+37664,enell high impact sports bra,random,0.8050784566641014,0.0,0.0
+38214,essie nail polish midnight cami,random,0.8345582924372243,0.75,0.0
+39520,family pajamas sets christmas,random,0.9580777588003656,1.0,0.0
+42481,free people bandeau bra,random,0.6982911650729023,0.5,0.25
+46441,gold metallic bustier,random,0.5830418880139137,0.0,0.0
+47322,green lace ruffle underwear women,random,0.777209196043751,0.5,0.0
+48821,hand free pumping bra,random,1.0,1.0,0.0
+50565,high waisted cotton underwear for women,random,0.8884634281196222,0.75,0.0
+56074,jockey boxers for men,random,1.0,1.0,0.0
+56649,juniors panties,random,0.8070484308408759,0.25,0.5
+57915,kids nightgowns,random,0.90948048424657,0.75,0.0
+57927,kids pajama pants lego,random,1.0,1.0,0.0
+59479,lace thong pack,random,1.0,1.0,0.0
+59540,lacy panty backs,random,0.9552009891550428,1.0,0.0
+62665,lingerie for women for plus size,random,0.906020903568465,0.5,0.0
+62669,lingerie plus size women,random,0.8899541168509599,0.75,0.25
+63486,long men underwear,random,0.6573908388962092,0.5,0.0
+63914,low back bodysuit for women,random,0.6430170393297373,0.25,0.0
+66312,matching pjs for couple prime,random,0.9007619020868618,0.75,0.0
+66313,matching pjs for moms and dogs,random,0.8730512610261598,1.0,0.0
+66357,maternity robes for hospital,random,0.874233276401097,0.75,0.0
+67241,men sleepwear,random,0.7799082337019199,0.75,0.25
+67285,men's boxer briefs underwear black,random,1.0,1.0,0.0
+67348,men's scotch plaid flannel robe,random,0.7518197079410681,0.75,0.0
+67781,mens overnight underwear,random,1.0,1.0,0.0
+67832,mens robe and slipper set,random,0.6868987422743598,0.5,0.25
+67981,mens trunk underwear pack,random,1.0,1.0,0.0
+67998,mens underwear hugo boss,random,0.7799082337019199,0.75,0.25
+73426,nightgown for women comfy,random,1.0,1.0,0.0
+73427,nightgowns,random,1.0,1.0,0.0
+73428,nightgowns for women,random,0.9603250160361274,1.0,0.0
+73429,nightgowns for women soft sexy,random,1.0,1.0,0.0
+74628,nude racerback sports bra,random,0.7264548930872685,0.5,0.0
+74632,nude strapless bra,random,0.7813643635398331,0.25,0.0
+74728,nurse lingerie for women,random,0.8229677179059929,0.75,0.0
+77288,pajama pants for men,random,0.5432439811952134,0.25,0.75
+77295,pajamas,random,0.9458352203602568,0.75,0.0
+77300,pajamas for women,random,0.933745776545611,1.0,0.0
+77302,pajamas union suit womens,random,0.9010362095152994,0.75,0.0
+80699,pj harvey shirt,random,0.8088969272944435,0.5,0.0
+80778,plaid pants pajamas,random,1.0,1.0,0.0
+49371,harry potter robe,random,1.0,1.0,0.0
+50710,hipster,random,0.4825458856047934,0.5,0.5
+50711,hipster shirts for men,random,1.0,1.0,0.0
+50874,holiday pjs,random,0.7948833084733515,0.5,0.0
+50917,holographic bodysuit snap,random,0.5993546928268811,0.0,0.0
+51425,hot pink plus size lingerie,random,0.712386124116945,0.25,0.0
+57628,kid skeleton pajamas,random,0.8000189840277595,0.75,0.0
+57996,kids size 6 pajamas how to train your dragon,random,0.290079576414554,0.25,0.75
+58914,knixteen period panties for teens,random,0.9552009891550428,1.0,0.0
+59562,ladies flannel nightgowns,random,0.8884634281196222,0.75,0.0
+59824,lansinoh pumping bra hands free,random,0.6785905418905757,0.0,0.0
+60146,large size panties,random,1.0,1.0,0.0
+60316,latex free bras for women,random,0.8464357396989171,0.75,0.0
+64330,luxury robes for women,random,1.0,1.0,0.0
+65031,maidenform bra,random,1.0,1.0,0.0
+66024,marvel women's pajamas,random,0.710013690094769,0.5,0.25
+66245,mastectomy bras for women,random,0.8584048945670532,0.75,0.0
+66548,maximum impact sports bras for women,random,1.0,1.0,0.0
+68135,merino wool mens underwear,random,0.9371166382005484,0.75,0.0
+68264,mesh bodysuit,random,1.0,1.0,0.0
+69608,minimizer bra,random,1.0,1.0,0.0
+73246,newly modern bra front closure,random,1.0,1.0,0.0
+74054,no elastic underwear women,random,0.7492432044523926,0.25,0.0
+78475,pearl thong,random,0.6822300741664004,0.5,0.25
+79320,petite sexy lingerie,random,0.9239702799224409,1.0,0.0
+80170,pink boxers for men,random,0.7824921565775406,0.75,0.0
+80264,pink mens pajama set,random,0.7861309207941459,0.25,0.0
+81489,plus size corset,random,0.9052116356304492,0.75,0.25
+81507,plus size goth lingerie,random,0.344241224926333,0.25,0.75
+81525,plus size lingerie,random,0.6037263218818902,0.5,0.25
+81556,plus size sexy panties,random,0.599976751690748,0.5,0.5
+84679,push up bras for women,random,1.0,1.0,0.0
+86473,red sexy lingerie for women,random,1.0,1.0,0.0
+86483,red skull corset,random,0.5383645499834202,0.25,0.75
+90647,satin pajamas for women size small,random,0.7752694859163964,0.5,0.0
+92048,sexy bras without underwire,random,0.6180303323060011,0.75,0.0
+92100,sexy panties,random,0.9621404437403492,1.0,0.0
+92104,sexy plus size lingerie,random,0.933745776545611,1.0,0.0
+92254,shaper bra,random,0.84141959741526,0.0,0.0
+92264,shapewear,random,0.9603250160361274,1.0,0.0
+92267,shapewear for women shorts,random,1.0,1.0,0.0
+92424,sheer robe with fur trim,random,0.7863884199373294,0.75,0.0
+92426,sheer thong,random,1.0,1.0,0.0
+92427,sheer underwear male,random,0.7759944384848244,0.75,0.25
+93331,silk bodysuit long sleevetops,random,0.6309297535714575,0.25,0.75
+93345,silk lingerie for women,random,0.7001883878322464,0.5,0.0
+93349,silk nightie with robe for women,random,0.7643144493469194,0.5,0.0
+93895,size 6 dinosaur pajamas,random,0.9580777588003656,1.0,0.0
+96493,spanx strapless bodysuit,random,0.8552597690796961,0.75,0.0
+96496,spanx white bodysuit,random,0.677101050029049,0.5,0.25
+96532,sparkling bodysuit for women,random,0.5605408801356914,0.25,0.5
+97011,sports bra for kids,random,0.6099075630560358,0.75,0.25
+98447,strapless bras for women push up,random,1.0,1.0,0.0
+98450,strapless skin colored bras women,random,0.689166561987965,0.25,0.5
+101182,teddy bear,random,1.0,1.0,0.0
+101188,teddy grahams,random,0.8698055002826973,0.75,0.0
+107838,vanity fair panties illumination,random,0.6394903316789448,0.5,0.25
+110983,white bodysuit,random,0.8769240118417218,1.0,0.0
+111048,white cotton underwear for girls,random,0.5004338987851332,0.0,0.0
+111198,white mesh bodysuit,random,0.691943487999779,0.25,0.25
+81461,plus lingerie,random,0.8884634281196223,1.0,0.0
+82695,postpartum nightgown for hospital,random,0.7571851349619023,0.25,0.0
+85193,racerback sports bra,random,0.8059116278765631,0.5,0.0
+85315,rael panty liners,random,0.9134872336594227,1.0,0.0
+85627,rasor back white sport bra,random,0.772837825180752,1.0,0.0
+86106,recent orders/ womens briefs,random,0.9052116356304492,0.75,0.25
+86412,red lingerie for women,random,1.0,1.0,0.0
+87034,removable bra,random,0.737461078226766,0.25,0.0
+90520,santa lingerie for women,random,0.7104093136645215,0.5,0.0
+92882,shorts pajama romper women,random,0.8276726234949914,0.75,0.0
+98141,sticky bra,random,0.8249505539106093,1.0,0.0
+98201,stitch pajamas,random,0.7290285269426553,0.5,0.5
+99388,superhero robes for boys,random,0.7781462767891939,0.75,0.25
+99435,supportive bralette,random,1.0,1.0,0.0
+99846,swimsuit padded push up bra,random,0.6433614498997944,0.25,0.0
+103706,toddler kitty robe,random,0.6966948862421782,0.5,0.5
+103715,toddler mickey mouse pajamas boys,random,0.7047190475203553,0.75,0.0
+103799,toddler underwear boys,random,1.0,1.0,0.0
+104557,toy story pajamas,random,1.0,1.0,0.0
+105329,triumph bras for women,random,0.8593224540196795,0.75,0.0
+105769,turkish terry cloth hooded robe mens,random,1.0,1.0,0.0
+106832,unicorn robe,random,1.0,1.0,0.0
+106847,unicorn underwear girls size 5,random,0.7897592815922669,0.75,0.0
+108149,velvet bodysuit for women thong,random,0.773122735452171,0.0,0.0
+108719,vintage bath robes for women,random,1.0,1.0,0.0
+112388,woman hipster panties,random,1.0,1.0,0.0
+112420,womans bath robes long,random,1.0,1.0,0.0
+112442,womans pajamas,random,1.0,1.0,0.0
+112559,women long lined sports bra,random,1.0,1.0,0.0
+112588,women pajamas with cats,random,0.8160282633206865,0.75,0.0
+112714,women's briefs underwear cotton 5mayi,random,1.0,1.0,0.0
+112766,women's satin pajama set,random,1.0,1.0,0.0
+112881,womens bras,random,1.0,1.0,0.0
+112929,womens cotton brief underwear,random,1.0,1.0,0.0
+113086,womens low impact sports bra,random,0.761788319680757,0.25,0.0
+113114,womens nightgowns soft,random,1.0,1.0,0.0
+113139,womens pajama shorts set,random,0.9371166382005484,0.75,0.0
+113162,womens plus size satin pajamas,random,1.0,1.0,0.0
+113366,womens underwear,random,1.0,1.0,0.0
+113370,womens underwear microfiber sexy,random,0.7628566435602361,0.5,0.0
+113371,womens underwear wedding,random,0.8814310174216852,0.75,0.0
+112385,woman cheeky underwear,random,0.7932553181441989,0.25,0.0
+113445,wonder nation girls underwear,random,0.7291734010062352,0.25,0.0
+113980,wrangler briefs,random,0.1679055298943539,0.0,0.75
+114739,yandy open cup harness bra,random,0.780393512797481,0.5,0.0
+3802,36h bras for women,bm25_title,1.0,1.0,0.0
+3814,38 ddd push up bras for women,bm25_title,0.7222651520524227,0.5,0.25
+3990,3x boxer briefs for men big and tall,bm25_title,1.0,1.0,0.0
+17955,body wrappers padded bra,bm25_title,0.9363792118010484,1.0,0.0
+17972,bodysuit,bm25_title,1.0,1.0,0.0
+17973,bodysuit for women,bm25_title,1.0,1.0,0.0
+19052,boxer briefs men 6 inch,bm25_title,0.8861107236627898,1.0,0.0
+19053,boxer briefs spandex,bm25_title,0.9132787479554084,1.0,0.0
+19058,boxer shorts knit men goodthread,bm25_title,1.0,0.75,0.0
+19064,boxers with passport pocket,bm25_title,0.8113499146016455,0.75,0.0
+19165,boys boxer briefs size 4,bm25_title,0.9603250160361274,1.0,0.0
+19306,boys underwear,bm25_title,1.0,1.0,0.0
+19351,bra lace,bm25_title,1.0,1.0,0.0
+19354,bra set wire free,bm25_title,1.0,1.0,0.0
+19360,bra without wire,bm25_title,1.0,1.0,0.0
+19472,bralettes,bm25_title,1.0,1.0,0.0
+19494,bras for women,bm25_title,1.0,1.0,0.0
+960,1-piece poly pjs,bm25_title,0.8809750481083819,0.75,0.0
+1382,100 cotton underwear without elastic high waist no chafing,bm25_title,0.6315977713665379,0.25,0.0
+1457,100% cotton underwear,bm25_title,0.8271978111463709,0.75,0.0
+2337,18 month ariel underwear,bm25_title,0.8083449922902429,0.25,0.0
+3176,28c bra,bm25_title,0.880543218576842,1.0,0.0
+3235,2t boy pajamas,bm25_title,1.0,1.0,0.0
+4781,5t boys underwear,bm25_title,1.0,1.0,0.0
+4820,5xl underwear for men big and tall,bm25_title,0.9621404437403492,1.0,0.0
+6584,addison meadow pajama set,bm25_title,1.0,1.0,0.0
+10312,arm and bra fat workout,bm25_title,0.6199981328360935,0.5,0.0
+12717,baleaf men's underwear,bm25_title,1.0,1.0,0.0
+12729,bali bras,bm25_title,1.0,1.0,0.0
+14579,bedhead pajamas asian print,bm25_title,0.8092584992254648,0.0,0.0
+15835,bikini underwear women,bm25_title,1.0,1.0,0.0
+16378,black bodysuit,bm25_title,1.0,1.0,0.0
+16766,black robe hook,bm25_title,1.0,1.0,0.0
+18995,bowling boxer briefs,bm25_title,1.0,0.25,0.0
+20281,buckle cutout bodysuit,bm25_title,0.9206500320722546,0.75,0.0
+20316,budweiser pajamas,bm25_title,0.6390093661761717,0.25,0.75
+20356,buffalo plaid pajamas,bm25_title,1.0,1.0,0.0
+21705,calvin klein underwear women thongs thick band,bm25_title,0.9363792118010484,1.0,0.0
+25946,christmas lights pajamas,bm25_title,0.6688905438534736,0.75,0.25
+25949,christmas lingerie ine,bm25_title,1.0,1.0,0.0
+25996,christmas pjs for toddlers,bm25_title,0.9552009891550428,1.0,0.0
+28068,comfortable pajamas for women,bm25_title,1.0,1.0,0.0
+28098,comfy underwear,bm25_title,1.0,1.0,0.0
+29470,cotton jersey nightgowns for women,bm25_title,1.0,1.0,0.0
+31053,cute pajamas for teen girls,bm25_title,0.9513467899190736,1.0,0.0
+41196,fleece plaid boys pj bottoms,bm25_title,0.8837625213518909,0.5,0.0
+42883,fruit of the loom bralettes for women,bm25_title,1.0,1.0,0.0
+45719,girls underwear size7,bm25_title,0.8175818498263497,0.25,0.0
+48629,halloween pajama pants men,bm25_title,0.8877260017201221,1.0,0.0
+48630,halloween pajamas adult,bm25_title,0.8518926709875353,0.5,0.0
+48640,halloween sexy bodysuit,bm25_title,0.880543218576842,1.0,0.0
+48971,hanes ball hammock boxer brief,bm25_title,0.9224654597764764,1.0,0.0
+48972,hanes boxer briefs,bm25_title,1.0,1.0,0.0
+48976,hanes bras for women wirefree,bm25_title,1.0,1.0,0.0
+48992,hanes ultimate comfortblend® t-shirt wirefree bra,bm25_title,1.0,1.0,0.0
+48993,hanes women's ultimate t-shirt soft foam underwire,bm25_title,0.8361760372634245,0.75,0.0
+24840,chantelle bras for women minimizer,bm25_title,0.8987130608687611,0.75,0.0
+25072,cheap corsets for women,bm25_title,1.0,1.0,0.0
+25216,cheetah kitty pjs,bm25_title,0.8999303695738284,0.5,0.0
+25516,child fitted pajamas beige,bm25_title,0.8317924452254415,0.5,0.25
+30313,cross front maternity bra,bm25_title,0.9206500320722546,0.75,0.0
+30314,cross front side buckle lace bras,bm25_title,1.0,1.0,0.0
+30592,cubu underwear,bm25_title,0.7461084036534275,0.25,0.25
+33804,disney pajama pants for women,bm25_title,1.0,1.0,0.0
+34347,dog christmas pajamas,bm25_title,1.0,1.0,0.0
+34363,dog collar for boxer,bm25_title,0.7383700994802561,0.75,0.0
+34489,dog pajamas,bm25_title,1.0,1.0,0.0
+35954,dunder mifflin robe grey,bm25_title,0.315928722885018,0.0,1.0
+36715,edible underwear for women,bm25_title,0.6410348090586802,0.75,0.25
+37479,emerald corset waist,bm25_title,0.8882194785259641,0.5,0.0
+37664,enell high impact sports bra,bm25_title,1.0,0.5,0.0
+38214,essie nail polish midnight cami,bm25_title,0.9636452638863132,1.0,0.0
+39520,family pajamas sets christmas,bm25_title,1.0,1.0,0.0
+42481,free people bandeau bra,bm25_title,1.0,1.0,0.0
+46441,gold metallic bustier,bm25_title,0.8858650122903946,0.75,0.0
+47322,green lace ruffle underwear women,bm25_title,0.9806992196617758,0.75,0.0
+48821,hand free pumping bra,bm25_title,1.0,1.0,0.0
+50565,high waisted cotton underwear for women,bm25_title,1.0,1.0,0.0
+56074,jockey boxers for men,bm25_title,1.0,1.0,0.0
+56649,juniors panties,bm25_title,0.1982004657207275,0.0,1.0
+57915,kids nightgowns,bm25_title,1.0,1.0,0.0
+57927,kids pajama pants lego,bm25_title,1.0,1.0,0.0
+59479,lace thong pack,bm25_title,1.0,1.0,0.0
+59540,lacy panty backs,bm25_title,0.8113499146016455,0.5,0.0
+62665,lingerie for women for plus size,bm25_title,0.8883650522312054,0.25,0.0
+62669,lingerie plus size women,bm25_title,0.9363792118010484,1.0,0.0
+63486,long men underwear,bm25_title,0.933745776545611,1.0,0.0
+63914,low back bodysuit for women,bm25_title,0.8753488749102809,0.5,0.0
+66312,matching pjs for couple prime,bm25_title,0.8791712690774833,1.0,0.0
+66313,matching pjs for moms and dogs,bm25_title,0.9002879747970063,0.75,0.0
+66357,maternity robes for hospital,bm25_title,0.9636452638863132,1.0,0.0
+67241,men sleepwear,bm25_title,1.0,1.0,0.0
+67285,men's boxer briefs underwear black,bm25_title,1.0,1.0,0.0
+67348,men's scotch plaid flannel robe,bm25_title,0.9516097402715324,1.0,0.0
+67781,mens overnight underwear,bm25_title,1.0,1.0,0.0
+67832,mens robe and slipper set,bm25_title,0.5167527505512353,0.0,0.0
+67981,mens trunk underwear pack,bm25_title,1.0,1.0,0.0
+67998,mens underwear hugo boss,bm25_title,0.9363792118010484,1.0,0.0
+73426,nightgown for women comfy,bm25_title,1.0,1.0,0.0
+73427,nightgowns,bm25_title,0.7420486774422689,0.75,0.25
+73428,nightgowns for women,bm25_title,1.0,1.0,0.0
+73429,nightgowns for women soft sexy,bm25_title,1.0,1.0,0.0
+74628,nude racerback sports bra,bm25_title,0.8719968219913283,0.75,0.0
+74632,nude strapless bra,bm25_title,0.8601230147739913,0.25,0.0
+74728,nurse lingerie for women,bm25_title,1.0,1.0,0.0
+77288,pajama pants for men,bm25_title,0.812931908673313,0.75,0.25
+77295,pajamas,bm25_title,1.0,1.0,0.0
+77300,pajamas for women,bm25_title,1.0,1.0,0.0
+77302,pajamas union suit womens,bm25_title,0.9079756641006058,0.75,0.0
+80699,pj harvey shirt,bm25_title,0.931246252187044,1.0,0.0
+80778,plaid pants pajamas,bm25_title,1.0,1.0,0.0
+49371,harry potter robe,bm25_title,1.0,1.0,0.0
+50710,hipster,bm25_title,0.6972220947095769,0.75,0.25
+50711,hipster shirts for men,bm25_title,1.0,1.0,0.0
+50874,holiday pjs,bm25_title,1.0,1.0,0.0
+50917,holographic bodysuit snap,bm25_title,0.7626399318535225,0.25,0.5
+51425,hot pink plus size lingerie,bm25_title,0.8829518585608053,0.5,0.0
+57628,kid skeleton pajamas,bm25_title,0.8378785402874104,0.75,0.0
+57996,kids size 6 pajamas how to train your dragon,bm25_title,0.0,0.0,1.0
+58914,knixteen period panties for teens,bm25_title,0.9458352203602568,0.75,0.0
+59562,ladies flannel nightgowns,bm25_title,0.9206500320722546,0.75,0.0
+59824,lansinoh pumping bra hands free,bm25_title,0.8230779647155542,0.0,0.0
+60146,large size panties,bm25_title,1.0,1.0,0.0
+60316,latex free bras for women,bm25_title,0.8820480387228063,1.0,0.0
+64330,luxury robes for women,bm25_title,1.0,1.0,0.0
+65031,maidenform bra,bm25_title,1.0,1.0,0.0
+66024,marvel women's pajamas,bm25_title,0.933745776545611,1.0,0.0
+66245,mastectomy bras for women,bm25_title,0.8088969272944435,0.5,0.0
+66548,maximum impact sports bras for women,bm25_title,1.0,1.0,0.0
+68135,merino wool mens underwear,bm25_title,0.8809750481083819,0.75,0.0
+68264,mesh bodysuit,bm25_title,1.0,1.0,0.0
+69608,minimizer bra,bm25_title,1.0,1.0,0.0
+73246,newly modern bra front closure,bm25_title,1.0,1.0,0.0
+74054,no elastic underwear women,bm25_title,0.7786565730976938,0.5,0.0
+78475,pearl thong,bm25_title,0.6166899123501438,0.75,0.25
+79320,petite sexy lingerie,bm25_title,0.8577666702728032,0.5,0.0
+80170,pink boxers for men,bm25_title,0.6839874883127756,0.25,0.0
+80264,pink mens pajama set,bm25_title,0.8480003899598549,0.25,0.0
+81489,plus size corset,bm25_title,0.8603818544462509,1.0,0.0
+81507,plus size goth lingerie,bm25_title,0.6193624336914594,0.25,0.75
+81525,plus size lingerie,bm25_title,0.866947989864271,1.0,0.0
+81556,plus size sexy panties,bm25_title,0.9363792118010484,1.0,0.0
+84679,push up bras for women,bm25_title,1.0,1.0,0.0
+86473,red sexy lingerie for women,bm25_title,1.0,1.0,0.0
+86483,red skull corset,bm25_title,0.7485779024752299,0.5,0.25
+90647,satin pajamas for women size small,bm25_title,0.9149920538053872,1.0,0.0
+92048,sexy bras without underwire,bm25_title,0.6436609498031083,0.5,0.25
+92100,sexy panties,bm25_title,0.9458352203602568,0.75,0.0
+92104,sexy plus size lingerie,bm25_title,1.0,1.0,0.0
+92254,shaper bra,bm25_title,0.9162663520642992,0.25,0.0
+92264,shapewear,bm25_title,1.0,1.0,0.0
+92267,shapewear for women shorts,bm25_title,1.0,1.0,0.0
+92424,sheer robe with fur trim,bm25_title,1.0,1.0,0.0
+92426,sheer thong,bm25_title,1.0,1.0,0.0
+92427,sheer underwear male,bm25_title,0.8414929602590189,1.0,0.0
+93331,silk bodysuit long sleevetops,bm25_title,0.0,0.0,1.0
+93345,silk lingerie for women,bm25_title,0.6992397658388371,0.5,0.0
+93349,silk nightie with robe for women,bm25_title,0.7835523778994656,0.5,0.0
+93895,size 6 dinosaur pajamas,bm25_title,0.843115491848731,0.75,0.0
+96493,spanx strapless bodysuit,bm25_title,0.6929290389958875,0.5,0.25
+96496,spanx white bodysuit,bm25_title,0.7419044441282687,0.5,0.0
+96532,sparkling bodysuit for women,bm25_title,0.6217528471013849,0.5,0.25
+97011,sports bra for kids,bm25_title,0.7211558598969096,0.5,0.5
+98447,strapless bras for women push up,bm25_title,1.0,1.0,0.0
+98450,strapless skin colored bras women,bm25_title,0.8612999451943208,0.75,0.25
+101182,teddy bear,bm25_title,1.0,1.0,0.0
+101188,teddy grahams,bm25_title,1.0,1.0,0.0
+107838,vanity fair panties illumination,bm25_title,1.0,1.0,0.0
+110983,white bodysuit,bm25_title,0.9603250160361274,1.0,0.0
+111048,white cotton underwear for girls,bm25_title,0.8281615489102532,0.75,0.25
+111198,white mesh bodysuit,bm25_title,0.9661598394021846,1.0,0.0
+81461,plus lingerie,bm25_title,1.0,1.0,0.0
+82695,postpartum nightgown for hospital,bm25_title,0.9552009891550428,1.0,0.0
+85193,racerback sports bra,bm25_title,0.9535108898223752,1.0,0.0
+85315,rael panty liners,bm25_title,0.9621404437403492,1.0,0.0
+85627,rasor back white sport bra,bm25_title,0.9305687780632228,1.0,0.0
+86106,recent orders/ womens briefs,bm25_title,0.92663607790064,1.0,0.0
+86412,red lingerie for women,bm25_title,1.0,1.0,0.0
+87034,removable bra,bm25_title,0.9322423154634524,0.75,0.0
+90520,santa lingerie for women,bm25_title,0.9257857076266623,1.0,0.0
+92882,shorts pajama romper women,bm25_title,0.7218241872904485,0.5,0.25
+98141,sticky bra,bm25_title,0.9636452638863132,1.0,0.0
+98201,stitch pajamas,bm25_title,0.819107914214038,0.75,0.25
+99388,superhero robes for boys,bm25_title,0.8611375561264455,0.75,0.25
+99435,supportive bralette,bm25_title,1.0,1.0,0.0
+99846,swimsuit padded push up bra,bm25_title,0.7915075364121815,0.5,0.0
+103706,toddler kitty robe,bm25_title,0.7649544505855146,0.75,0.25
+103715,toddler mickey mouse pajamas boys,bm25_title,0.6662768491181694,0.75,0.25
+103799,toddler underwear boys,bm25_title,1.0,1.0,0.0
+104557,toy story pajamas,bm25_title,1.0,1.0,0.0
+105329,triumph bras for women,bm25_title,1.0,1.0,0.0
+105769,turkish terry cloth hooded robe mens,bm25_title,0.9305687780632228,1.0,0.0
+106832,unicorn robe,bm25_title,1.0,1.0,0.0
+106847,unicorn underwear girls size 5,bm25_title,0.9257857076266623,1.0,0.0
+108149,velvet bodysuit for women thong,bm25_title,0.8487484903014473,0.0,0.0
+108719,vintage bath robes for women,bm25_title,1.0,1.0,0.0
+112388,woman hipster panties,bm25_title,1.0,1.0,0.0
+112420,womans bath robes long,bm25_title,0.9206500320722546,0.75,0.0
+112442,womans pajamas,bm25_title,1.0,1.0,0.0
+112559,women long lined sports bra,bm25_title,0.9371166382005484,0.75,0.0
+112588,women pajamas with cats,bm25_title,0.9007619020868618,0.75,0.0
+112714,women's briefs underwear cotton 5mayi,bm25_title,1.0,1.0,0.0
+112766,women's satin pajama set,bm25_title,1.0,1.0,0.0
+112881,womens bras,bm25_title,1.0,1.0,0.0
+112929,womens cotton brief underwear,bm25_title,1.0,1.0,0.0
+113086,womens low impact sports bra,bm25_title,1.0,0.5,0.0
+113114,womens nightgowns soft,bm25_title,1.0,1.0,0.0
+113139,womens pajama shorts set,bm25_title,1.0,1.0,0.0
+113162,womens plus size satin pajamas,bm25_title,0.9603250160361274,1.0,0.0
+113366,womens underwear,bm25_title,1.0,1.0,0.0
+113370,womens underwear microfiber sexy,bm25_title,0.8759414292767275,0.75,0.0
+113371,womens underwear wedding,bm25_title,0.8899517822526923,1.0,0.0
+112385,woman cheeky underwear,bm25_title,1.0,1.0,0.0
+113445,wonder nation girls underwear,bm25_title,1.0,0.75,0.0
+113980,wrangler briefs,bm25_title,0.4181199866004988,0.0,0.75
+114739,yandy open cup harness bra,bm25_title,0.918846253041356,1.0,0.0
+3802,36h bras for women,bm25_multifield,1.0,1.0,0.0
+3814,38 ddd push up bras for women,bm25_multifield,0.8208588129622224,0.75,0.0
+3990,3x boxer briefs for men big and tall,bm25_multifield,1.0,1.0,0.0
+17955,body wrappers padded bra,bm25_multifield,0.9363792118010484,1.0,0.0
+17972,bodysuit,bm25_multifield,1.0,1.0,0.0
+17973,bodysuit for women,bm25_multifield,1.0,1.0,0.0
+19052,boxer briefs men 6 inch,bm25_multifield,0.9094245487194396,1.0,0.0
+19053,boxer briefs spandex,bm25_multifield,0.9007619020868618,0.75,0.0
+19058,boxer shorts knit men goodthread,bm25_multifield,1.0,0.75,0.0
+19064,boxers with passport pocket,bm25_multifield,0.8809750481083819,0.75,0.0
+19165,boys boxer briefs size 4,bm25_multifield,0.9206500320722546,0.75,0.0
+19306,boys underwear,bm25_multifield,1.0,1.0,0.0
+19351,bra lace,bm25_multifield,1.0,1.0,0.0
+19354,bra set wire free,bm25_multifield,1.0,1.0,0.0
+19360,bra without wire,bm25_multifield,1.0,1.0,0.0
+19472,bralettes,bm25_multifield,1.0,1.0,0.0
+19494,bras for women,bm25_multifield,1.0,1.0,0.0
+960,1-piece poly pjs,bm25_multifield,0.8923176273555912,0.75,0.0
+1382,100 cotton underwear without elastic high waist no chafing,bm25_multifield,0.629879157452568,0.25,0.0
+1457,100% cotton underwear,bm25_multifield,0.824563011232877,0.5,0.0
+2337,18 month ariel underwear,bm25_multifield,0.8083449922902429,0.25,0.0
+3176,28c bra,bm25_multifield,0.8465971224471186,0.5,0.0
+3235,2t boy pajamas,bm25_multifield,1.0,1.0,0.0
+4781,5t boys underwear,bm25_multifield,1.0,1.0,0.0
+4820,5xl underwear for men big and tall,bm25_multifield,1.0,1.0,0.0
+6584,addison meadow pajama set,bm25_multifield,1.0,1.0,0.0
+10312,arm and bra fat workout,bm25_multifield,0.6710257214249559,0.5,0.0
+12717,baleaf men's underwear,bm25_multifield,0.9621404437403492,1.0,0.0
+12729,bali bras,bm25_multifield,1.0,1.0,0.0
+14579,bedhead pajamas asian print,bm25_multifield,0.8003138120112865,0.0,0.0
+15835,bikini underwear women,bm25_multifield,1.0,1.0,0.0
+16378,black bodysuit,bm25_multifield,1.0,1.0,0.0
+16766,black robe hook,bm25_multifield,1.0,1.0,0.0
+18995,bowling boxer briefs,bm25_multifield,1.0,0.25,0.0
+20281,buckle cutout bodysuit,bm25_multifield,0.8570292438733029,0.75,0.0
+20316,budweiser pajamas,bm25_multifield,0.4740920705369816,0.25,0.75
+20356,buffalo plaid pajamas,bm25_multifield,1.0,1.0,0.0
+21705,calvin klein underwear women thongs thick band,bm25_multifield,0.933745776545611,1.0,0.0
+25946,christmas lights pajamas,bm25_multifield,0.7257387477485204,0.5,0.25
+25949,christmas lingerie ine,bm25_multifield,1.0,1.0,0.0
+25996,christmas pjs for toddlers,bm25_multifield,0.91552600519117,1.0,0.0
+28068,comfortable pajamas for women,bm25_multifield,1.0,1.0,0.0
+28098,comfy underwear,bm25_multifield,1.0,1.0,0.0
+29470,cotton jersey nightgowns for women,bm25_multifield,1.0,1.0,0.0
+31053,cute pajamas for teen girls,bm25_multifield,0.874233276401097,0.75,0.0
+41196,fleece plaid boys pj bottoms,bm25_multifield,0.9559316471538596,0.5,0.0
+42883,fruit of the loom bralettes for women,bm25_multifield,1.0,1.0,0.0
+45719,girls underwear size7,bm25_multifield,0.9617442917495602,0.5,0.0
+48629,halloween pajama pants men,bm25_multifield,0.9603250160361274,1.0,0.0
+48630,halloween pajamas adult,bm25_multifield,0.8900321176843845,0.75,0.0
+48640,halloween sexy bodysuit,bm25_multifield,0.8838634664270282,1.0,0.0
+48971,hanes ball hammock boxer brief,bm25_multifield,0.7810454767063586,0.75,0.0
+48972,hanes boxer briefs,bm25_multifield,1.0,1.0,0.0
+48976,hanes bras for women wirefree,bm25_multifield,1.0,1.0,0.0
+48992,hanes ultimate comfortblend® t-shirt wirefree bra,bm25_multifield,1.0,1.0,0.0
+48993,hanes women's ultimate t-shirt soft foam underwire,bm25_multifield,0.8323334867007789,1.0,0.0
+24840,chantelle bras for women minimizer,bm25_multifield,0.9638749248006582,0.75,0.0
+25072,cheap corsets for women,bm25_multifield,1.0,1.0,0.0
+25216,cheetah kitty pjs,bm25_multifield,0.8670150659120152,0.5,0.0
+25516,child fitted pajamas beige,bm25_multifield,0.9142753256931708,0.5,0.0
+30313,cross front maternity bra,bm25_multifield,0.9371166382005484,0.75,0.0
+30314,cross front side buckle lace bras,bm25_multifield,1.0,1.0,0.0
+30592,cubu underwear,bm25_multifield,0.7461084036534275,0.25,0.25
+33804,disney pajama pants for women,bm25_multifield,1.0,1.0,0.0
+34347,dog christmas pajamas,bm25_multifield,0.9371166382005486,1.0,0.0
+34363,dog collar for boxer,bm25_multifield,0.8803273038110723,1.0,0.0
+34489,dog pajamas,bm25_multifield,1.0,1.0,0.0
+35954,dunder mifflin robe grey,bm25_multifield,0.312935318475379,0.0,1.0
+36715,edible underwear for women,bm25_multifield,0.5659653542055513,0.75,0.25
+37479,emerald corset waist,bm25_multifield,0.8529368957860413,0.75,0.0
+37664,enell high impact sports bra,bm25_multifield,0.9740146523091748,0.5,0.0
+38214,essie nail polish midnight cami,bm25_multifield,1.0,1.0,0.0
+39520,family pajamas sets christmas,bm25_multifield,1.0,1.0,0.0
+42481,free people bandeau bra,bm25_multifield,1.0,1.0,0.0
+46441,gold metallic bustier,bm25_multifield,0.9408488892745056,0.75,0.0
+47322,green lace ruffle underwear women,bm25_multifield,0.9398103490696428,0.5,0.0
+48821,hand free pumping bra,bm25_multifield,1.0,1.0,0.0
+50565,high waisted cotton underwear for women,bm25_multifield,1.0,1.0,0.0
+56074,jockey boxers for men,bm25_multifield,1.0,1.0,0.0
+56649,juniors panties,bm25_multifield,0.1687488731482446,0.0,1.0
+57915,kids nightgowns,bm25_multifield,1.0,1.0,0.0
+57927,kids pajama pants lego,bm25_multifield,1.0,1.0,0.0
+59479,lace thong pack,bm25_multifield,1.0,1.0,0.0
+59540,lacy panty backs,bm25_multifield,0.7749951784879588,0.5,0.0
+62665,lingerie for women for plus size,bm25_multifield,0.9173976810805674,0.5,0.0
+62669,lingerie plus size women,bm25_multifield,1.0,1.0,0.0
+63486,long men underwear,bm25_multifield,0.933745776545611,1.0,0.0
+63914,low back bodysuit for women,bm25_multifield,0.7603266120778512,0.5,0.0
+66312,matching pjs for couple prime,bm25_multifield,0.8820480387228063,1.0,0.0
+66313,matching pjs for moms and dogs,bm25_multifield,0.9142230339292572,1.0,0.0
+66357,maternity robes for hospital,bm25_multifield,0.9636452638863132,1.0,0.0
+67241,men sleepwear,bm25_multifield,1.0,1.0,0.0
+67285,men's boxer briefs underwear black,bm25_multifield,1.0,1.0,0.0
+67348,men's scotch plaid flannel robe,bm25_multifield,0.996413589210944,1.0,0.0
+67781,mens overnight underwear,bm25_multifield,1.0,1.0,0.0
+67832,mens robe and slipper set,bm25_multifield,0.5167527505512353,0.0,0.0
+67981,mens trunk underwear pack,bm25_multifield,1.0,1.0,0.0
+67998,mens underwear hugo boss,bm25_multifield,0.8643145546088337,1.0,0.0
+73426,nightgown for women comfy,bm25_multifield,1.0,1.0,0.0
+73427,nightgowns,bm25_multifield,0.92663607790064,1.0,0.0
+73428,nightgowns for women,bm25_multifield,0.9552009891550428,1.0,0.0
+73429,nightgowns for women soft sexy,bm25_multifield,1.0,1.0,0.0
+74628,nude racerback sports bra,bm25_multifield,0.9371166382005484,0.75,0.0
+74632,nude strapless bra,bm25_multifield,0.865656114155938,0.25,0.0
+74728,nurse lingerie for women,bm25_multifield,1.0,1.0,0.0
+77288,pajama pants for men,bm25_multifield,0.817362645460631,0.5,0.5
+77295,pajamas,bm25_multifield,1.0,1.0,0.0
+77300,pajamas for women,bm25_multifield,1.0,1.0,0.0
+77302,pajamas union suit womens,bm25_multifield,0.9458352203602568,0.75,0.0
+80699,pj harvey shirt,bm25_multifield,0.9324174457286606,1.0,0.0
+80778,plaid pants pajamas,bm25_multifield,1.0,1.0,0.0
+49371,harry potter robe,bm25_multifield,1.0,1.0,0.0
+50710,hipster,bm25_multifield,0.781248617080457,0.5,0.5
+50711,hipster shirts for men,bm25_multifield,1.0,1.0,0.0
+50874,holiday pjs,bm25_multifield,1.0,1.0,0.0
+50917,holographic bodysuit snap,bm25_multifield,0.7469518291679595,0.25,0.5
+51425,hot pink plus size lingerie,bm25_multifield,0.8465971224471186,0.5,0.0
+57628,kid skeleton pajamas,bm25_multifield,0.8323110352014628,0.75,0.0
+57996,kids size 6 pajamas how to train your dragon,bm25_multifield,0.2399211845064163,0.0,1.0
+58914,knixteen period panties for teens,bm25_multifield,0.9371166382005484,0.75,0.0
+59562,ladies flannel nightgowns,bm25_multifield,0.9603250160361274,1.0,0.0
+59824,lansinoh pumping bra hands free,bm25_multifield,0.8141141387157795,0.25,0.0
+60146,large size panties,bm25_multifield,1.0,1.0,0.0
+60316,latex free bras for women,bm25_multifield,0.8820480387228063,1.0,0.0
+64330,luxury robes for women,bm25_multifield,1.0,1.0,0.0
+65031,maidenform bra,bm25_multifield,1.0,1.0,0.0
+66024,marvel women's pajamas,bm25_multifield,0.933745776545611,1.0,0.0
+66245,mastectomy bras for women,bm25_multifield,0.8954564279672653,0.75,0.0
+66548,maximum impact sports bras for women,bm25_multifield,1.0,1.0,0.0
+68135,merino wool mens underwear,bm25_multifield,0.9371166382005484,0.75,0.0
+68264,mesh bodysuit,bm25_multifield,1.0,1.0,0.0
+69608,minimizer bra,bm25_multifield,1.0,1.0,0.0
+73246,newly modern bra front closure,bm25_multifield,1.0,1.0,0.0
+74054,no elastic underwear women,bm25_multifield,0.7631782635846435,0.5,0.0
+78475,pearl thong,bm25_multifield,0.6166899123501438,0.75,0.25
+79320,petite sexy lingerie,bm25_multifield,0.8664852524325112,0.5,0.0
+80170,pink boxers for men,bm25_multifield,0.7893135949475892,0.5,0.0
+80264,pink mens pajama set,bm25_multifield,0.7055338944283355,0.25,0.0
+81489,plus size corset,bm25_multifield,0.914856882358379,1.0,0.0
+81507,plus size goth lingerie,bm25_multifield,0.7903261407928717,0.25,0.75
+81525,plus size lingerie,bm25_multifield,0.9363792118010484,1.0,0.0
+81556,plus size sexy panties,bm25_multifield,0.9305687780632228,1.0,0.0
+84679,push up bras for women,bm25_multifield,1.0,1.0,0.0
+86473,red sexy lingerie for women,bm25_multifield,1.0,1.0,0.0
+86483,red skull corset,bm25_multifield,0.7566572186913693,0.5,0.25
+90647,satin pajamas for women size small,bm25_multifield,0.9603250160361274,1.0,0.0
+92048,sexy bras without underwire,bm25_multifield,0.46438977798793,0.5,0.25
+92100,sexy panties,bm25_multifield,0.9206500320722546,0.75,0.0
+92104,sexy plus size lingerie,bm25_multifield,1.0,1.0,0.0
+92254,shaper bra,bm25_multifield,0.8387049725241666,0.0,0.0
+92264,shapewear,bm25_multifield,0.9636452638863132,1.0,0.0
+92267,shapewear for women shorts,bm25_multifield,1.0,1.0,0.0
+92424,sheer robe with fur trim,bm25_multifield,1.0,1.0,0.0
+92426,sheer thong,bm25_multifield,1.0,1.0,0.0
+92427,sheer underwear male,bm25_multifield,0.7695261902392829,0.75,0.25
+93331,silk bodysuit long sleevetops,bm25_multifield,0.0,0.0,1.0
+93345,silk lingerie for women,bm25_multifield,0.6974606382644354,0.5,0.0
+93349,silk nightie with robe for women,bm25_multifield,0.7348991678185393,0.5,0.0
+93895,size 6 dinosaur pajamas,bm25_multifield,0.8716209279869191,0.75,0.0
+96493,spanx strapless bodysuit,bm25_multifield,0.6182161175577607,0.75,0.25
+96496,spanx white bodysuit,bm25_multifield,0.781305120663704,0.75,0.0
+96532,sparkling bodysuit for women,bm25_multifield,0.6883267576865222,0.5,0.25
+97011,sports bra for kids,bm25_multifield,0.6110745696749454,0.5,0.5
+98447,strapless bras for women push up,bm25_multifield,1.0,1.0,0.0
+98450,strapless skin colored bras women,bm25_multifield,0.9216789445948592,0.75,0.0
+101182,teddy bear,bm25_multifield,1.0,1.0,0.0
+101188,teddy grahams,bm25_multifield,1.0,1.0,0.0
+107838,vanity fair panties illumination,bm25_multifield,1.0,1.0,0.0
+110983,white bodysuit,bm25_multifield,1.0,1.0,0.0
+111048,white cotton underwear for girls,bm25_multifield,0.7948281525084459,0.75,0.0
+111198,white mesh bodysuit,bm25_multifield,0.9925042539238412,1.0,0.0
+81461,plus lingerie,bm25_multifield,1.0,1.0,0.0
+82695,postpartum nightgown for hospital,bm25_multifield,0.9458352203602568,0.75,0.0
+85193,racerback sports bra,bm25_multifield,0.9107775255304552,1.0,0.0
+85315,rael panty liners,bm25_multifield,0.9603250160361274,1.0,0.0
+85627,rasor back white sport bra,bm25_multifield,0.92663607790064,1.0,0.0
+86106,recent orders/ womens briefs,bm25_multifield,0.8389574121760601,0.75,0.25
+86412,red lingerie for women,bm25_multifield,1.0,1.0,0.0
+87034,removable bra,bm25_multifield,0.8713793546560779,0.75,0.0
+90520,santa lingerie for women,bm25_multifield,0.918846253041356,1.0,0.0
+92882,shorts pajama romper women,bm25_multifield,0.7448176887693687,0.75,0.25
+98141,sticky bra,bm25_multifield,0.9636452638863132,1.0,0.0
+98201,stitch pajamas,bm25_multifield,0.5644921396795607,0.25,0.75
+99388,superhero robes for boys,bm25_multifield,0.8611375561264455,0.75,0.25
+99435,supportive bralette,bm25_multifield,1.0,1.0,0.0
+99846,swimsuit padded push up bra,bm25_multifield,0.8287824140411031,0.75,0.0
+103706,toddler kitty robe,bm25_multifield,0.694198689864434,0.75,0.25
+103715,toddler mickey mouse pajamas boys,bm25_multifield,0.4880675217797477,0.5,0.5
+103799,toddler underwear boys,bm25_multifield,1.0,1.0,0.0
+104557,toy story pajamas,bm25_multifield,1.0,1.0,0.0
+105329,triumph bras for women,bm25_multifield,1.0,1.0,0.0
+105769,turkish terry cloth hooded robe mens,bm25_multifield,1.0,1.0,0.0
+106832,unicorn robe,bm25_multifield,1.0,1.0,0.0
+106847,unicorn underwear girls size 5,bm25_multifield,1.0,1.0,0.0
+108149,velvet bodysuit for women thong,bm25_multifield,0.9162663520642992,0.25,0.0
+108719,vintage bath robes for women,bm25_multifield,1.0,1.0,0.0
+112388,woman hipster panties,bm25_multifield,1.0,1.0,0.0
+112420,womans bath robes long,bm25_multifield,0.8827904758126037,0.75,0.0
+112442,womans pajamas,bm25_multifield,1.0,1.0,0.0
+112559,women long lined sports bra,bm25_multifield,0.9206500320722546,0.75,0.0
+112588,women pajamas with cats,bm25_multifield,0.9257857076266623,1.0,0.0
+112714,women's briefs underwear cotton 5mayi,bm25_multifield,1.0,1.0,0.0
+112766,women's satin pajama set,bm25_multifield,1.0,1.0,0.0
+112881,womens bras,bm25_multifield,1.0,1.0,0.0
+112929,womens cotton brief underwear,bm25_multifield,1.0,1.0,0.0
+113086,womens low impact sports bra,bm25_multifield,0.9740146523091748,0.5,0.0
+113114,womens nightgowns soft,bm25_multifield,1.0,1.0,0.0
+113139,womens pajama shorts set,bm25_multifield,0.9621404437403492,1.0,0.0
+113162,womens plus size satin pajamas,bm25_multifield,0.9552009891550428,1.0,0.0
+113366,womens underwear,bm25_multifield,1.0,1.0,0.0
+113370,womens underwear microfiber sexy,bm25_multifield,0.833202746715217,0.5,0.0
+113371,womens underwear wedding,bm25_multifield,0.9942173966026456,1.0,0.0
+112385,woman cheeky underwear,bm25_multifield,1.0,1.0,0.0
+113445,wonder nation girls underwear,bm25_multifield,1.0,0.75,0.0
+113980,wrangler briefs,bm25_multifield,0.3062162791711545,0.0,1.0
+114739,yandy open cup harness bra,bm25_multifield,0.918846253041356,1.0,0.0
+3802,36h bras for women,ltr_lambdarank,1.0,1.0,0.0
+3814,38 ddd push up bras for women,ltr_lambdarank,0.7645146181880503,0.75,0.0
+3990,3x boxer briefs for men big and tall,ltr_lambdarank,1.0,1.0,0.0
+17955,body wrappers padded bra,ltr_lambdarank,0.9363792118010484,1.0,0.0
+17972,bodysuit,ltr_lambdarank,1.0,1.0,0.0
+17973,bodysuit for women,ltr_lambdarank,1.0,1.0,0.0
+19052,boxer briefs men 6 inch,ltr_lambdarank,0.8697495647555666,1.0,0.0
+19053,boxer briefs spandex,ltr_lambdarank,0.9636452638863132,1.0,0.0
+19058,boxer shorts knit men goodthread,ltr_lambdarank,1.0,0.75,0.0
+19064,boxers with passport pocket,ltr_lambdarank,0.8113499146016455,0.75,0.0
+19165,boys boxer briefs size 4,ltr_lambdarank,0.874233276401097,0.75,0.0
+19306,boys underwear,ltr_lambdarank,1.0,1.0,0.0
+19351,bra lace,ltr_lambdarank,1.0,1.0,0.0
+19354,bra set wire free,ltr_lambdarank,1.0,1.0,0.0
+19360,bra without wire,ltr_lambdarank,0.9621404437403492,1.0,0.0
+19472,bralettes,ltr_lambdarank,1.0,1.0,0.0
+19494,bras for women,ltr_lambdarank,1.0,1.0,0.0
+960,1-piece poly pjs,ltr_lambdarank,0.8992570819408976,0.75,0.0
+1382,100 cotton underwear without elastic high waist no chafing,ltr_lambdarank,0.696171732884241,0.5,0.0
+1457,100% cotton underwear,ltr_lambdarank,0.8465411869199879,0.75,0.0
+2337,18 month ariel underwear,ltr_lambdarank,0.6773953858021435,0.25,0.25
+3176,28c bra,ltr_lambdarank,0.8178320423515849,0.5,0.0
+3235,2t boy pajamas,ltr_lambdarank,1.0,1.0,0.0
+4781,5t boys underwear,ltr_lambdarank,1.0,1.0,0.0
+4820,5xl underwear for men big and tall,ltr_lambdarank,0.9621404437403492,1.0,0.0
+6584,addison meadow pajama set,ltr_lambdarank,1.0,1.0,0.0
+10312,arm and bra fat workout,ltr_lambdarank,0.6905629845698271,0.25,0.0
+12717,baleaf men's underwear,ltr_lambdarank,1.0,1.0,0.0
+12729,bali bras,ltr_lambdarank,1.0,1.0,0.0
+14579,bedhead pajamas asian print,ltr_lambdarank,0.8010582017353802,0.0,0.0
+15835,bikini underwear women,ltr_lambdarank,1.0,1.0,0.0
+16378,black bodysuit,ltr_lambdarank,1.0,1.0,0.0
+16766,black robe hook,ltr_lambdarank,1.0,1.0,0.0
+18995,bowling boxer briefs,ltr_lambdarank,1.0,0.25,0.0
+20281,buckle cutout bodysuit,ltr_lambdarank,0.9621404437403492,1.0,0.0
+20316,budweiser pajamas,ltr_lambdarank,0.6836550817096436,0.75,0.25
+20356,buffalo plaid pajamas,ltr_lambdarank,1.0,1.0,0.0
+21705,calvin klein underwear women thongs thick band,ltr_lambdarank,0.9363792118010484,1.0,0.0
+25946,christmas lights pajamas,ltr_lambdarank,0.7299099441418074,0.75,0.25
+25949,christmas lingerie ine,ltr_lambdarank,1.0,1.0,0.0
+25996,christmas pjs for toddlers,ltr_lambdarank,0.921723022686679,1.0,0.0
+28068,comfortable pajamas for women,ltr_lambdarank,1.0,1.0,0.0
+28098,comfy underwear,ltr_lambdarank,1.0,1.0,0.0
+29470,cotton jersey nightgowns for women,ltr_lambdarank,1.0,1.0,0.0
+31053,cute pajamas for teen girls,ltr_lambdarank,0.9513467899190736,1.0,0.0
+41196,fleece plaid boys pj bottoms,ltr_lambdarank,0.9462686490894598,0.5,0.0
+42883,fruit of the loom bralettes for women,ltr_lambdarank,1.0,1.0,0.0
+45719,girls underwear size7,ltr_lambdarank,0.9566103992850123,0.5,0.0
+48629,halloween pajama pants men,ltr_lambdarank,0.8734958500015968,0.75,0.0
+48630,halloween pajamas adult,ltr_lambdarank,0.8987130608687611,0.75,0.0
+48640,halloween sexy bodysuit,ltr_lambdarank,0.8861107236627898,1.0,0.0
+48971,hanes ball hammock boxer brief,ltr_lambdarank,0.8544580710959403,0.75,0.0
+48972,hanes boxer briefs,ltr_lambdarank,1.0,1.0,0.0
+48976,hanes bras for women wirefree,ltr_lambdarank,1.0,1.0,0.0
+48992,hanes ultimate comfortblend® t-shirt wirefree bra,ltr_lambdarank,1.0,1.0,0.0
+48993,hanes women's ultimate t-shirt soft foam underwire,ltr_lambdarank,0.8379914649676463,0.75,0.0
+24840,chantelle bras for women minimizer,ltr_lambdarank,0.9777204427148586,0.75,0.0
+25072,cheap corsets for women,ltr_lambdarank,1.0,1.0,0.0
+25216,cheetah kitty pjs,ltr_lambdarank,0.8636112872513192,0.5,0.0
+25516,child fitted pajamas beige,ltr_lambdarank,0.7320078676329753,0.5,0.0
+30313,cross front maternity bra,ltr_lambdarank,0.911671805955201,1.0,0.0
+30314,cross front side buckle lace bras,ltr_lambdarank,1.0,1.0,0.0
+30592,cubu underwear,ltr_lambdarank,0.6969217258494308,0.25,0.25
+33804,disney pajama pants for women,ltr_lambdarank,1.0,1.0,0.0
+34347,dog christmas pajamas,ltr_lambdarank,1.0,1.0,0.0
+34363,dog collar for boxer,ltr_lambdarank,0.7441513983342095,0.75,0.0
+34489,dog pajamas,ltr_lambdarank,1.0,1.0,0.0
+35954,dunder mifflin robe grey,ltr_lambdarank,0.2600872198866271,0.0,1.0
+36715,edible underwear for women,ltr_lambdarank,0.5762708242954708,0.5,0.5
+37479,emerald corset waist,ltr_lambdarank,0.8919613740476462,0.75,0.0
+37664,enell high impact sports bra,ltr_lambdarank,0.9007660711870076,0.5,0.0
+38214,essie nail polish midnight cami,ltr_lambdarank,1.0,1.0,0.0
+39520,family pajamas sets christmas,ltr_lambdarank,1.0,1.0,0.0
+42481,free people bandeau bra,ltr_lambdarank,1.0,1.0,0.0
+46441,gold metallic bustier,ltr_lambdarank,0.9495944869029258,0.75,0.0
+47322,green lace ruffle underwear women,ltr_lambdarank,0.9593260953772358,0.5,0.0
+48821,hand free pumping bra,ltr_lambdarank,1.0,1.0,0.0
+50565,high waisted cotton underwear for women,ltr_lambdarank,1.0,1.0,0.0
+56074,jockey boxers for men,ltr_lambdarank,1.0,1.0,0.0
+56649,juniors panties,ltr_lambdarank,0.226453964832311,0.25,0.75
+57915,kids nightgowns,ltr_lambdarank,1.0,1.0,0.0
+57927,kids pajama pants lego,ltr_lambdarank,1.0,1.0,0.0
+59479,lace thong pack,ltr_lambdarank,1.0,1.0,0.0
+59540,lacy panty backs,ltr_lambdarank,0.7450956911472565,0.5,0.0
+62665,lingerie for women for plus size,ltr_lambdarank,1.0,1.0,0.0
+62669,lingerie plus size women,ltr_lambdarank,1.0,1.0,0.0
+63486,long men underwear,ltr_lambdarank,0.8785021462446924,1.0,0.0
+63914,low back bodysuit for women,ltr_lambdarank,0.8633896469136618,0.5,0.0
+66312,matching pjs for couple prime,ltr_lambdarank,0.8861107236627898,1.0,0.0
+66313,matching pjs for moms and dogs,ltr_lambdarank,0.8938571669803239,0.75,0.0
+66357,maternity robes for hospital,ltr_lambdarank,1.0,1.0,0.0
+67241,men sleepwear,ltr_lambdarank,1.0,1.0,0.0
+67285,men's boxer briefs underwear black,ltr_lambdarank,1.0,1.0,0.0
+67348,men's scotch plaid flannel robe,ltr_lambdarank,0.9925042539238412,1.0,0.0
+67781,mens overnight underwear,ltr_lambdarank,1.0,1.0,0.0
+67832,mens robe and slipper set,ltr_lambdarank,0.5167527505512353,0.0,0.0
+67981,mens trunk underwear pack,ltr_lambdarank,1.0,1.0,0.0
+67998,mens underwear hugo boss,ltr_lambdarank,1.0,1.0,0.0
+73426,nightgown for women comfy,ltr_lambdarank,1.0,1.0,0.0
+73427,nightgowns,ltr_lambdarank,0.92663607790064,1.0,0.0
+73428,nightgowns for women,ltr_lambdarank,0.9636452638863132,1.0,0.0
+73429,nightgowns for women soft sexy,ltr_lambdarank,1.0,1.0,0.0
+74628,nude racerback sports bra,ltr_lambdarank,0.8951943970009142,0.75,0.0
+74632,nude strapless bra,ltr_lambdarank,0.8559931160915383,0.25,0.0
+74728,nurse lingerie for women,ltr_lambdarank,1.0,1.0,0.0
+77288,pajama pants for men,ltr_lambdarank,0.7589608760625297,0.75,0.0
+77295,pajamas,ltr_lambdarank,1.0,1.0,0.0
+77300,pajamas for women,ltr_lambdarank,1.0,1.0,0.0
+77302,pajamas union suit womens,ltr_lambdarank,0.9371166382005484,0.75,0.0
+80699,pj harvey shirt,ltr_lambdarank,0.996554491601198,1.0,0.0
+80778,plaid pants pajamas,ltr_lambdarank,1.0,1.0,0.0
+49371,harry potter robe,ltr_lambdarank,1.0,1.0,0.0
+50710,hipster,ltr_lambdarank,0.67971840049647,0.5,0.5
+50711,hipster shirts for men,ltr_lambdarank,1.0,1.0,0.0
+50874,holiday pjs,ltr_lambdarank,1.0,1.0,0.0
+50917,holographic bodysuit snap,ltr_lambdarank,0.6971651409689629,0.25,0.5
+51425,hot pink plus size lingerie,ltr_lambdarank,0.8668727951102436,1.0,0.0
+57628,kid skeleton pajamas,ltr_lambdarank,0.8255800663201708,0.75,0.0
+57996,kids size 6 pajamas how to train your dragon,ltr_lambdarank,0.4249588983483942,0.25,0.75
+58914,knixteen period panties for teens,ltr_lambdarank,0.9206500320722546,0.75,0.0
+59562,ladies flannel nightgowns,ltr_lambdarank,0.9552009891550428,1.0,0.0
+59824,lansinoh pumping bra hands free,ltr_lambdarank,0.8119034252222374,0.0,0.0
+60146,large size panties,ltr_lambdarank,1.0,1.0,0.0
+60316,latex free bras for women,ltr_lambdarank,0.918402774836493,1.0,0.0
+64330,luxury robes for women,ltr_lambdarank,1.0,1.0,0.0
+65031,maidenform bra,ltr_lambdarank,1.0,1.0,0.0
+66024,marvel women's pajamas,ltr_lambdarank,0.9363792118010484,1.0,0.0
+66245,mastectomy bras for women,ltr_lambdarank,0.91022343015346,1.0,0.0
+66548,maximum impact sports bras for women,ltr_lambdarank,1.0,1.0,0.0
+68135,merino wool mens underwear,ltr_lambdarank,0.9206500320722546,0.75,0.0
+68264,mesh bodysuit,ltr_lambdarank,1.0,1.0,0.0
+69608,minimizer bra,ltr_lambdarank,1.0,1.0,0.0
+73246,newly modern bra front closure,ltr_lambdarank,1.0,1.0,0.0
+74054,no elastic underwear women,ltr_lambdarank,0.7631782635846435,0.5,0.0
+78475,pearl thong,ltr_lambdarank,0.7710042803362763,0.75,0.25
+79320,petite sexy lingerie,ltr_lambdarank,0.9010362095152994,0.75,0.0
+80170,pink boxers for men,ltr_lambdarank,0.7757806990306376,0.5,0.0
+80264,pink mens pajama set,ltr_lambdarank,0.6930174730899856,0.25,0.0
+81489,plus size corset,ltr_lambdarank,1.0,1.0,0.0
+81507,plus size goth lingerie,ltr_lambdarank,0.8027566226448737,0.25,0.75
+81525,plus size lingerie,ltr_lambdarank,1.0,1.0,0.0
+81556,plus size sexy panties,ltr_lambdarank,0.9305687780632228,1.0,0.0
+84679,push up bras for women,ltr_lambdarank,1.0,1.0,0.0
+86473,red sexy lingerie for women,ltr_lambdarank,1.0,1.0,0.0
+86483,red skull corset,ltr_lambdarank,0.9175908628424914,0.5,0.25
+90647,satin pajamas for women size small,ltr_lambdarank,0.9371166382005484,0.75,0.0
+92048,sexy bras without underwire,ltr_lambdarank,0.5121353950144691,0.5,0.5
+92100,sexy panties,ltr_lambdarank,0.882214432161305,0.75,0.0
+92104,sexy plus size lingerie,ltr_lambdarank,1.0,1.0,0.0
+92254,shaper bra,ltr_lambdarank,0.9162663520642992,0.25,0.0
+92264,shapewear,ltr_lambdarank,0.9513467899190736,1.0,0.0
+92267,shapewear for women shorts,ltr_lambdarank,1.0,1.0,0.0
+92424,sheer robe with fur trim,ltr_lambdarank,1.0,1.0,0.0
+92426,sheer thong,ltr_lambdarank,1.0,1.0,0.0
+92427,sheer underwear male,ltr_lambdarank,0.8482378089219647,1.0,0.0
+93331,silk bodysuit long sleevetops,ltr_lambdarank,0.0,0.0,1.0
+93345,silk lingerie for women,ltr_lambdarank,0.7155449892189294,0.75,0.0
+93349,silk nightie with robe for women,ltr_lambdarank,0.7315789199683532,0.5,0.0
+93895,size 6 dinosaur pajamas,ltr_lambdarank,0.8716209279869191,0.75,0.0
+96493,spanx strapless bodysuit,ltr_lambdarank,0.7795383557599918,0.75,0.0
+96496,spanx white bodysuit,ltr_lambdarank,0.788086983453836,0.5,0.0
+96532,sparkling bodysuit for women,ltr_lambdarank,0.768596461010498,0.75,0.0
+97011,sports bra for kids,ltr_lambdarank,0.7089874950249132,0.5,0.5
+98447,strapless bras for women push up,ltr_lambdarank,1.0,1.0,0.0
+98450,strapless skin colored bras women,ltr_lambdarank,0.851114664366783,0.5,0.25
+101182,teddy bear,ltr_lambdarank,1.0,1.0,0.0
+101188,teddy grahams,ltr_lambdarank,1.0,1.0,0.0
+107838,vanity fair panties illumination,ltr_lambdarank,0.918402774836493,1.0,0.0
+110983,white bodysuit,ltr_lambdarank,0.9132787479554084,1.0,0.0
+111048,white cotton underwear for girls,ltr_lambdarank,0.8234075635440725,0.75,0.25
+111198,white mesh bodysuit,ltr_lambdarank,0.9925042539238412,1.0,0.0
+81461,plus lingerie,ltr_lambdarank,1.0,1.0,0.0
+82695,postpartum nightgown for hospital,ltr_lambdarank,0.9513467899190736,1.0,0.0
+85193,racerback sports bra,ltr_lambdarank,0.9519492984335528,1.0,0.0
+85315,rael panty liners,ltr_lambdarank,1.0,1.0,0.0
+85627,rasor back white sport bra,ltr_lambdarank,0.914856882358379,1.0,0.0
+86106,recent orders/ womens briefs,ltr_lambdarank,0.7136540102475307,0.75,0.25
+86412,red lingerie for women,ltr_lambdarank,1.0,1.0,0.0
+87034,removable bra,ltr_lambdarank,0.9391370391926254,1.0,0.0
+90520,santa lingerie for women,ltr_lambdarank,0.8861107236627898,1.0,0.0
+92882,shorts pajama romper women,ltr_lambdarank,0.7641494786217129,0.75,0.25
+98141,sticky bra,ltr_lambdarank,1.0,1.0,0.0
+98201,stitch pajamas,ltr_lambdarank,0.7326492160647052,0.5,0.5
+99388,superhero robes for boys,ltr_lambdarank,0.8899541168509599,0.75,0.25
+99435,supportive bralette,ltr_lambdarank,1.0,1.0,0.0
+99846,swimsuit padded push up bra,ltr_lambdarank,0.7797274737368058,0.5,0.0
+103706,toddler kitty robe,ltr_lambdarank,0.7809470087087703,0.75,0.25
+103715,toddler mickey mouse pajamas boys,ltr_lambdarank,0.8543560631727065,1.0,0.0
+103799,toddler underwear boys,ltr_lambdarank,1.0,1.0,0.0
+104557,toy story pajamas,ltr_lambdarank,1.0,1.0,0.0
+105329,triumph bras for women,ltr_lambdarank,1.0,1.0,0.0
+105769,turkish terry cloth hooded robe mens,ltr_lambdarank,1.0,1.0,0.0
+106832,unicorn robe,ltr_lambdarank,1.0,1.0,0.0
+106847,unicorn underwear girls size 5,ltr_lambdarank,1.0,1.0,0.0
+108149,velvet bodysuit for women thong,ltr_lambdarank,0.8708334548527367,0.25,0.0
+108719,vintage bath robes for women,ltr_lambdarank,1.0,1.0,0.0
+112388,woman hipster panties,ltr_lambdarank,1.0,1.0,0.0
+112420,womans bath robes long,ltr_lambdarank,0.9206500320722546,0.75,0.0
+112442,womans pajamas,ltr_lambdarank,1.0,1.0,0.0
+112559,women long lined sports bra,ltr_lambdarank,0.9206500320722546,0.75,0.0
+112588,women pajamas with cats,ltr_lambdarank,0.8820480387228063,1.0,0.0
+112714,women's briefs underwear cotton 5mayi,ltr_lambdarank,1.0,1.0,0.0
+112766,women's satin pajama set,ltr_lambdarank,1.0,1.0,0.0
+112881,womens bras,ltr_lambdarank,1.0,1.0,0.0
+112929,womens cotton brief underwear,ltr_lambdarank,1.0,1.0,0.0
+113086,womens low impact sports bra,ltr_lambdarank,0.9740146523091748,0.5,0.0
+113114,womens nightgowns soft,ltr_lambdarank,1.0,1.0,0.0
+113139,womens pajama shorts set,ltr_lambdarank,0.9603250160361274,1.0,0.0
+113162,womens plus size satin pajamas,ltr_lambdarank,0.9580777588003656,1.0,0.0
+113366,womens underwear,ltr_lambdarank,1.0,1.0,0.0
+113370,womens underwear microfiber sexy,ltr_lambdarank,0.9741182791329486,0.75,0.0
+113371,womens underwear wedding,ltr_lambdarank,0.9836478723381472,0.75,0.0
+112385,woman cheeky underwear,ltr_lambdarank,0.9882838477021384,0.75,0.0
+113445,wonder nation girls underwear,ltr_lambdarank,1.0,0.75,0.0
+113980,wrangler briefs,ltr_lambdarank,0.3664409992343401,0.0,0.75
+114739,yandy open cup harness bra,ltr_lambdarank,0.9552009891550428,1.0,0.0

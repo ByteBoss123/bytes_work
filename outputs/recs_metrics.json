@@ -1,0 +1,195 @@
+{
+  "split": {
+    "validation": [
+      "2017-04-01",
+      "2017-07-01"
+    ],
+    "test": [
+      "2017-07-01",
+      "2018-01-08"
+    ]
+  },
+  "test_users": 19338,
+  "returning_users": 5826,
+  "first_time_users": 13512,
+  "test_rentals_on_known_items": 28830,
+  "catalog_items": 4083,
+  "chosen_on_validation": {
+    "returning": {
+      "accuracy": "p0.0_i0.0_a0.0",
+      "fit_guardrail": "p0.0_i0.0_a1.0"
+    },
+    "first_time": {
+      "accuracy": "p0.5_i1.0_a0.0",
+      "fit_guardrail": "p0.5_i1.0_a1.0"
+    }
+  },
+  "validation_top3": {
+    "returning": {
+      "p0.0_i0.0_a0.0": {
+        "hit": 0.0225,
+        "ndcg": 0.0087,
+        "recall": 0.0177,
+        "fit_hit": 0.0163,
+        "exp_misfit": 0.2208
+      },
+      "p0.0_i0.0_a1.0": {
+        "hit": 0.0213,
+        "ndcg": 0.0085,
+        "recall": 0.0169,
+        "fit_hit": 0.0167,
+        "exp_misfit": 0.1678
+      },
+      "p0.0_i0.0_a2.0": {
+        "hit": 0.0205,
+        "ndcg": 0.0084,
+        "recall": 0.0164,
+        "fit_hit": 0.0163,
+        "exp_misfit": 0.1452
+      }
+    },
+    "first_time": {
+      "p0.5_i1.0_a0.0": {
+        "hit": 0.0391,
+        "ndcg": 0.0183,
+        "recall": 0.0345,
+        "fit_hit": 0.0292,
+        "exp_misfit": 0.2139
+      },
+      "p0.5_i2.0_a0.0": {
+        "hit": 0.0391,
+        "ndcg": 0.0183,
+        "recall": 0.0345,
+        "fit_hit": 0.0292,
+        "exp_misfit": 0.2139
+      },
+      "p0.5_i0.5_a0.0": {
+        "hit": 0.0391,
+        "ndcg": 0.0183,
+        "recall": 0.0345,
+        "fit_hit": 0.0292,
+        "exp_misfit": 0.2139
+      }
+    }
+  },
+  "test": {
+    "popularity": {
+      "all": {
+        "hit": 0.0338,
+        "ndcg": 0.0142,
+        "recall": 0.0277,
+        "fit_hit": 0.0265,
+        "exp_misfit": 0.2197
+      },
+      "returning": {
+        "hit": 0.0273,
+        "ndcg": 0.01,
+        "recall": 0.02,
+        "fit_hit": 0.0216,
+        "exp_misfit": 0.2199
+      },
+      "first_time": {
+        "hit": 0.0366,
+        "ndcg": 0.016,
+        "recall": 0.0309,
+        "fit_hit": 0.0286,
+        "exp_misfit": 0.2196
+      }
+    },
+    "segment_routed_accuracy": {
+      "all": {
+        "hit": 0.0391,
+        "ndcg": 0.0176,
+        "recall": 0.0326,
+        "fit_hit": 0.0316,
+        "exp_misfit": 0.2231
+      },
+      "returning": {
+        "hit": 0.0273,
+        "ndcg": 0.01,
+        "recall": 0.02,
+        "fit_hit": 0.0216,
+        "exp_misfit": 0.2199
+      },
+      "first_time": {
+        "hit": 0.0443,
+        "ndcg": 0.0208,
+        "recall": 0.038,
+        "fit_hit": 0.0359,
+        "exp_misfit": 0.2245
+      }
+    },
+    "segment_routed_fit_guardrail": {
+      "all": {
+        "hit": 0.0365,
+        "ndcg": 0.0169,
+        "recall": 0.0302,
+        "fit_hit": 0.0297,
+        "exp_misfit": 0.179
+      },
+      "returning": {
+        "hit": 0.0273,
+        "ndcg": 0.0093,
+        "recall": 0.02,
+        "fit_hit": 0.0221,
+        "exp_misfit": 0.1827
+      },
+      "first_time": {
+        "hit": 0.0405,
+        "ndcg": 0.0202,
+        "recall": 0.0346,
+        "fit_hit": 0.033,
+        "exp_misfit": 0.1775
+      }
+    }
+  },
+  "accuracy_vs_popularity_ndcg": {
+    "delta": 0.0033761886631915104,
+    "ci95": [
+      0.002469104536721211,
+      0.004275388884403885
+    ]
+  },
+  "accuracy_vs_popularity_hit": {
+    "delta": 0.005378012203950771,
+    "ci95": [
+      0.0034129692832764505,
+      0.007446478436239528
+    ]
+  },
+  "first_time_accuracy_vs_popularity_ndcg": {
+    "delta": 0.004831907664949484,
+    "ci95": [
+      0.0034796904514275842,
+      0.006121234339949249
+    ]
+  },
+  "returning_accuracy_vs_popularity_ndcg": {
+    "delta": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "guardrail_vs_accuracy_exp_misfit": {
+    "delta": -0.04406387301981159,
+    "ci95": [
+      -0.04432255560254984,
+      -0.04380628643759735
+    ]
+  },
+  "guardrail_vs_accuracy_ndcg": {
+    "delta": -0.0006735015964634663,
+    "ci95": [
+      -0.001291152337533001,
+      -5.013014381665968e-05
+    ]
+  },
+  "guardrail_vs_accuracy_fit_hit": {
+    "delta": -0.001861619609059882,
+    "ci95": [
+      -0.0033095459716620127,
+      -0.0004654049022649705
+    ]
+  }
+}

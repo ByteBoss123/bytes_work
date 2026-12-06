@@ -1,0 +1,18 @@
+{
+  "size": 100,
+  "query": {
+    "multi_match": {
+      "query": "<shopper query>",
+      "type": "most_fields",
+      "fields": [
+        "title^3",
+        "brand^2",
+        "bullets^1",
+        "description^0.5"
+      ]
+    }
+  },
+  "_source": [
+    "product_id"
+  ]
+}
