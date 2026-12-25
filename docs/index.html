@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Applied ML and Analytics Projects - Amarnath Reddy Ganta</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 1.05rem/1.55 system-ui, sans-serif; max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+h1 { line-height: 1.2; }
+h2 { font-size: 1.2rem; margin-bottom: 0; }
+article { border-top: 1px solid #8886; padding: .5rem 0; }
+article p { margin: .4rem 0; }
+.s { opacity: .75; font-size: .92rem; }
+</style>
+</head>
+<body>
+<h1>Applied ML and Analytics Projects</h1>
+<p>Amarnath Reddy Ganta. Five projects on real public data. <a href="https://github.com/ByteBoss123">GitHub profile</a></p>
+<article><h2><a href="https://github.com/ByteBoss123/bytes_work/tree/main/news-recommender">News recommender</a></h2><p><em>Can a two-stage model rank news better than popularity, including brand-new articles?</em></p><p>0.708 AUC vs 0.521 for popularity on held-out readers; 0.679 on articles never seen in training</p><p class="s">PyTorch, LightGBM, FastAPI</p></article>
+<article><h2><a href="https://github.com/ByteBoss123/bytes_work/tree/main/search-ranking-size-recommender">Search ranking and size-aware recommendations</a></h2><p><em>Does learning-to-rank improve fashion search?</em></p><p>NDCG@10 0.908 vs 0.900 for BM25, a small and uncertain gain</p><p class="s">LightGBM, Elasticsearch, AWS</p></article>
+<article><h2><a href="https://github.com/ByteBoss123/bytes_work/tree/main/pharmacy-prior-auth-forecast">Prior-authorization forecast</a></h2><p><em>Which Medicare Part D drugs will need prior authorization next year?</em></p><p>0.995 ROC-AUC on 1.12M pairs, but no better than carrying last year&#x27;s rule forward at the operating point, so the simpler rule is recommended</p><p class="s">scikit-learn, SQL, Docker, AWS Lambda</p></article>
+<article><h2><a href="https://github.com/ByteBoss123/bytes_work/tree/main/incident-process-mining">Incident process mining</a></h2><p><em>What slows down IT incident resolution?</em></p><p>Incidents arriving off-hours wait 1.82x as long in queues; the apparent &quot;ping-pong&quot; effect mostly disappears once time at risk is handled</p><p class="s">DuckDB SQL, statsmodels</p></article>
+<article><h2><a href="https://github.com/ByteBoss123/bytes_work/tree/main/speaker-aware-speech-llm">Speaker-aware speech LLM</a></h2><p><em>Can one model go from audio to transcript and intent?</em></p><p>Training and evaluation code with tests; no results are committed yet</p><p class="s">PyTorch, Whisper, Qwen, LoRA, GRPO</p></article>
+</body>
+</html>
