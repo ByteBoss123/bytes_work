@@ -1,0 +1,171 @@
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+{
+  "test_half": {
+    "impressions": 36601,
+    "users": 24954
+  },
+  "results": {
+    "Popularity (train-period clicks)": {
+      "AUC": 0.5212696950673852,
+      "MRR": 0.23613064812260043,
+      "nDCG@5": 0.24538165586142238,
+      "nDCG@10": 0.30778660838801064,
+      "n_impressions": 36601
+    },
+    "Category affinity": {
+      "AUC": 0.6181178570127251,
+      "MRR": 0.2968562916868048,
+      "nDCG@5": 0.3239660837367251,
+      "nDCG@10": 0.38346403930457806,
+      "n_impressions": 36601
+    },
+    "Two-tower, mean-pool user tower": {
+      "AUC": 0.6303443320579398,
+      "MRR": 0.3051526631964869,
+      "nDCG@5": 0.33423863658521974,
+      "nDCG@10": 0.3927877577719735,
+      "n_impressions": 36601
+    },
+    "Two-tower, transformer user tower": {
+      "AUC": 0.6527347230099454,
+      "MRR": 0.3147096976850582,
+      "nDCG@5": 0.3464812583995339,
+      "nDCG@10": 0.4071727978245902,
+      "n_impressions": 36601
+    },
+    "LambdaRank, no neural features": {
+      "AUC": 0.6759808563973023,
+      "MRR": 0.33643804681017364,
+      "nDCG@5": 0.37214490610932777,
+      "nDCG@10": 0.43065463383959107,
+      "n_impressions": 36601
+    },
+    "LambdaRank + two-tower features": {
+      "AUC": 0.7080679716422785,
+      "MRR": 0.3564171326186484,
+      "nDCG@5": 0.3931239831275767,
+      "nDCG@10": 0.45202819902107083,
+      "n_impressions": 36601
+    }
+  },
+  "bootstrap_95ci": {
+    "LambdaRank + two-tower features vs Popularity (train-period clicks)": {
+      "AUC": {
+        "diff": 0.18679827657489337,
+        "ci95": [
+          0.18291493372598838,
+          0.1905843113046559
+        ]
+      },
+      "nDCG@10": {
+        "diff": 0.14424159063306025,
+        "ci95": [
+          0.14084582665211998,
+          0.14767318429987628
+        ]
+      }
+    },
+    "LambdaRank + two-tower features vs Two-tower, transformer user tower": {
+      "AUC": {
+        "diff": 0.055333248632333194,
+        "ci95": [
+          0.05277333496852567,
+          0.05795967922039838
+        ]
+      },
+      "nDCG@10": {
+        "diff": 0.044855401196480675,
+        "ci95": [
+          0.04258969575808834,
+          0.047274740310515505
+        ]
+      }
+    },
+    "LambdaRank + two-tower features vs LambdaRank, no neural features": {
+      "AUC": {
+        "diff": 0.03208711524497617,
+        "ci95": [
+          0.029689642844995482,
+          0.0343380515895758
+        ]
+      },
+      "nDCG@10": {
+        "diff": 0.021373565181479832,
+        "ci95": [
+          0.0193819418568795,
+          0.02339077248331565
+        ]
+      }
+    }
+  },
+  "cold_start": {
+    "share_of_test_clicks_on_new_articles": 0.25060439462044015,
+    "impressions": 29632,
+    "results": {
+      "Popularity (train-period clicks)": 0.5,
+      "Category affinity": 0.6110157508740068,
+      "Two-tower, mean-pool user tower": 0.6319246433727919,
+      "Two-tower, transformer user tower": 0.6528165195412111,
+      "LambdaRank, no neural features": 0.6276675430309347,
+      "LambdaRank + two-tower features": 0.6792736136267788
+    }
+  },
+  "by_history_length_AUC": {
+    "no history": {
+      "impressions": 1101,
+      "Popularity (train-period clicks)": 0.5154,
+      "Two-tower, transformer user tower": 0.569,
+      "LambdaRank + two-tower features": 0.6353
+    },
+    "1-9 clicks": {
+      "impressions": 10030,
+      "Popularity (train-period clicks)": 0.5348,
+      "Two-tower, transformer user tower": 0.6246,
+      "LambdaRank + two-tower features": 0.6886
+    },
+    "10+ clicks": {
+      "impressions": 25470,
+      "Popularity (train-period clicks)": 0.5162,
+      "Two-tower, transformer user tower": 0.6674,
+      "LambdaRank + two-tower features": 0.7189
+    }
+  },
+  "retrieval_full_inventory": {
+    "inventory_size": 5369,
+    "clicks_evaluated": 54127,
+    "Recall@10": {
+      "two_tower_transformer": 0.01714486300737155,
+      "popularity": 0.0027897352522770523
+    },
+    "Recall@50": {
+      "two_tower_transformer": 0.06527241487612467,
+      "popularity": 0.012489145897611173
+    },
+    "Recall@100": {
+      "two_tower_transformer": 0.10514161139542187,
+      "popularity": 0.026714948177434552
+    }
+  },
+  "reranker": {
+    "best_iteration": 97,
+    "feature_gain": {
+      "s_tr": 31833.9,
+      "z_tr": 33916.0,
+      "rk_tr": 14870.8,
+      "s_mp": 9838.0,
+      "z_mp": 17788.0,
+      "rk_mp": 8082.8,
+      "log_clicks": 9362.6,
+      "log_shows": 16915.2,
+      "ctr": 21063.3,
+      "is_new": 255.9,
+      "cat_aff": 10194.3,
+      "sub_aff": 15102.6,
+      "ent_cos": 14214.2,
+      "log_hist": 11283.3
+    }
+  }
+}

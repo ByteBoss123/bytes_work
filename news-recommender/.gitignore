@@ -1,0 +1,6 @@
+data/
+artifacts/*.npy
+artifacts/*.pkl
+__pycache__/
+.pytest_cache/
+.Rhistory

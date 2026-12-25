@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+reports/*.sqlite
+reports/telemetry.sqlite
+node_modules/
+data/

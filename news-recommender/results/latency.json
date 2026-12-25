@@ -1,0 +1,16 @@
+{
+  "users": 300,
+  "clicks_replayed": 443,
+  "requests": 886,
+  "errors": 0,
+  "pool_size": 5369,
+  "click_update_ms": {
+    "p50": 4.2495529996813275,
+    "p95": 6.331718700494092
+  },
+  "recommend_ms": {
+    "p50": 5.073502999948687,
+    "p95": 6.391751199771532
+  },
+  "note": "In-process FastAPI TestClient on a 2-vCPU CPU machine; no network hop."
+}

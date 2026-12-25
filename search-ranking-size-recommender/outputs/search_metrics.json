@@ -1,0 +1,85 @@
+{
+  "test_queries": 216,
+  "test_pairs": 4147,
+  "train_queries": 682,
+  "val_queries": 170,
+  "best_iteration": 38,
+  "validation_ndcg10": {
+    "intimates_only": 0.941850450191511,
+    "intimates_plus_general": 0.9401033480436535,
+    "bm25_multifield": 0.9335875178834647
+  },
+  "chosen_training_set": "intimates_only",
+  "general_training_queries": 12000,
+  "ranking": {
+    "random": {
+      "ndcg10": 0.8298,
+      "exact_at4": 0.6887,
+      "irrelevant_at4": 0.0845
+    },
+    "bm25_title": {
+      "ndcg10": 0.8996,
+      "exact_at4": 0.8113,
+      "irrelevant_at4": 0.0567
+    },
+    "bm25_multifield": {
+      "ndcg10": 0.8999,
+      "exact_at4": 0.8113,
+      "irrelevant_at4": 0.0602
+    },
+    "ltr_lambdarank": {
+      "ndcg10": 0.9077,
+      "exact_at4": 0.8287,
+      "irrelevant_at4": 0.0509
+    }
+  },
+  "ltr_vs_bm25_multifield_ndcg10": {
+    "mean_delta": 0.007824062945495737,
+    "ci95": [
+      0.0006413278757076092,
+      0.015211469837809266
+    ],
+    "queries_better": 66,
+    "queries_worse": 51,
+    "queries": 216
+  },
+  "ltr_vs_bm25_multifield_irrelevant_at4": {
+    "mean_delta": -0.009259259259259259,
+    "ci95": [
+      -0.020833333333333332,
+      0.0011574074074074073
+    ],
+    "queries_better": 5,
+    "queries_worse": 10,
+    "queries": 216
+  },
+  "retrieval_bm25_full_catalog": {
+    "recall@10": 0.21206607715244094,
+    "recall@50": 0.4258272842105901,
+    "recall@100": 0.51813243041087,
+    "queries": 216,
+    "catalog_size": 16637
+  },
+  "feature_importance_gain": {
+    "bm25_multi_rel": 0.3267,
+    "cov_all": 0.2228,
+    "cov_title": 0.1238,
+    "char_title_sim": 0.0889,
+    "bm25_multi": 0.0396,
+    "bm25_desc": 0.0359,
+    "bm25_bullets": 0.0336,
+    "has_bullets": 0.0329,
+    "bm25_title": 0.0322,
+    "title_len": 0.019,
+    "category_in_title": 0.0157,
+    "query_len": 0.0052,
+    "gender_conflict": 0.0047,
+    "has_desc": 0.0044,
+    "pack_match": 0.0042,
+    "kids_conflict": 0.0038,
+    "bm25_brand": 0.0032,
+    "brand_in_query": 0.0022,
+    "plus_match": 0.0012,
+    "color_in_query": 0.0
+  }
+}

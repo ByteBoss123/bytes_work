@@ -1,0 +1,105 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "similarity": {
+      "default": {
+        "type": "BM25",
+        "k1": 1.2,
+        "b": 0.75
+      }
+    },
+    "analysis": {
+      "filter": {
+        "english_possessive": {
+          "type": "stemmer",
+          "language": "possessive_english"
+        },
+        "light_english": {
+          "type": "stemmer",
+          "language": "light_english"
+        },
+        "shop_stop": {
+          "type": "stop",
+          "stopwords": [
+            "for",
+            "the",
+            "a",
+            "an",
+            "and",
+            "of",
+            "with",
+            "in",
+            "to",
+            "on",
+            "by",
+            "set"
+          ]
+        },
+        "intimates_synonyms": {
+          "type": "synonym",
+          "synonyms": [
+            "pj => pajama",
+            "pjs => pajama",
+            "pyjama => pajama",
+            "jammie => pajama",
+            "nightie => nightgown",
+            "undie => underwear",
+            "knicker => panty",
+            "bralet => bralette",
+            "pushup => push",
+            "teddie => teddy",
+            "cheekie => cheeky",
+            "lingery => lingerie"
+          ]
+        }
+      },
+      "analyzer": {
+        "intimates_text": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": [
+            "english_possessive",
+            "lowercase",
+            "asciifolding",
+            "shop_stop",
+            "light_english",
+            "intimates_synonyms"
+          ]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "properties": {
+      "product_id": {
+        "type": "keyword"
+      },
+      "title": {
+        "type": "text",
+        "analyzer": "intimates_text"
+      },
+      "brand": {
+        "type": "text",
+        "analyzer": "intimates_text",
+        "fields": {
+          "raw": {
+            "type": "keyword"
+          }
+        }
+      },
+      "color": {
+        "type": "text",
+        "analyzer": "intimates_text"
+      },
+      "bullets": {
+        "type": "text",
+        "analyzer": "intimates_text"
+      },
+      "description": {
+        "type": "text",
+        "analyzer": "intimates_text"
+      }
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "sentences": 1081,
+  "notes": 74,
+  "rules_chosen_per_fold": [
+    {
+      "DRUG": "lexicon",
+      "FREQUENCY": "lexicon + non-overlapping llm",
+      "ROUTE": "llm"
+    },
+    {
+      "DRUG": "lexicon",
+      "FREQUENCY": "lexicon + non-overlapping llm",
+      "ROUTE": "llm"
+    },
+    {
+      "DRUG": "lexicon",
+      "FREQUENCY": "lexicon + non-overlapping llm",
+      "ROUTE": "llm"
+    },
+    {
+      "DRUG": "lexicon",
+      "FREQUENCY": "lexicon + non-overlapping llm",
+      "ROUTE": "llm"
+    },
+    {
+      "DRUG": "lexicon",
+      "FREQUENCY": "lexicon + non-overlapping llm",
+      "ROUTE": "llm"
+    }
+  ],
+  "lexicon": {
+    "DRUG": {
+      "gold": 338,
+      "predicted": 323,
+      "tp": 315,
+      "precision": 0.9752321981424149,
+      "recall": 0.9319526627218935,
+      "f1": 0.9531013615733738,
+      "lenient_recall": 0.9497041420118343
+    },
+    "FREQUENCY": {
+      "gold": 286,
+      "predicted": 277,
+      "tp": 271,
+      "precision": 0.9783393501805054,
+      "recall": 0.9475524475524476,
+      "f1": 0.9626998223801067,
+      "lenient_recall": 0.9475524475524476
+    },
+    "ROUTE": {
+      "gold": 278,
+      "predicted": 335,
+      "tp": 218,
+      "precision": 0.6507462686567164,
+      "recall": 0.7841726618705036,
+      "f1": 0.7112561174551387,
+      "lenient_recall": 0.7841726618705036
+    },
+    "ALL": {
+      "gold": 902,
+      "predicted": 935,
+      "tp": 804,
+      "precision": 0.8598930481283422,
+      "recall": 0.8913525498891353,
+      "f1": 0.8753402286336418,
+      "lenient_recall": 0.8980044345898004
+    }
+  },
+  "llm": {
+    "DRUG": {
+      "gold": 338,
+      "predicted": 350,
+      "tp": 320,
+      "precision": 0.9142857142857143,
+      "recall": 0.9467455621301775,
+      "f1": 0.9302325581395349,
+      "lenient_recall": 0.9615384615384616
+    },
+    "FREQUENCY": {
+      "gold": 286,
+      "predicted": 289,
+      "tp": 276,
+      "precision": 0.9550173010380623,
+      "recall": 0.965034965034965,
+      "f1": 0.96,
+      "lenient_recall": 0.972027972027972
+    },
+    "ROUTE": {
+      "gold": 278,
+      "predicted": 281,
+      "tp": 254,
+      "precision": 0.9039145907473309,
+      "recall": 0.9136690647482014,
+      "f1": 0.9087656529516993,
+      "lenient_recall": 0.9136690647482014
+    },
+    "ALL": {
+      "gold": 902,
+      "predicted": 920,
+      "tp": 850,
+      "precision": 0.9239130434782609,
+      "recall": 0.9423503325942351,
+      "f1": 0.9330406147091109,
+      "lenient_recall": 0.950110864745011
+    }
+  },
+  "hybrid": {
+    "DRUG": {
+      "gold": 338,
+      "predicted": 323,
+      "tp": 315,
+      "precision": 0.9752321981424149,
+      "recall": 0.9319526627218935,
+      "f1": 0.9531013615733738,
+      "lenient_recall": 0.9497041420118343
+    },
+    "FREQUENCY": {
+      "gold": 286,
+      "predicted": 299,
+      "tp": 284,
+      "precision": 0.9498327759197325,
+      "recall": 0.993006993006993,
+      "f1": 0.9709401709401708,
+      "lenient_recall": 0.9965034965034965
+    },
+    "ROUTE": {
+      "gold": 278,
+      "predicted": 281,
+      "tp": 254,
+      "precision": 0.9039145907473309,
+      "recall": 0.9136690647482014,
+      "f1": 0.9087656529516993,
+      "lenient_recall": 0.9136690647482014
+    },
+    "ALL": {
+      "gold": 902,
+      "predicted": 903,
+      "tp": 853,
+      "precision": 0.9446290143964563,
+      "recall": 0.9456762749445676,
+      "f1": 0.9451523545706371,
+      "lenient_recall": 0.9534368070953437
+    }
+  },
+  "hybrid_minus_llm_f1": {
+    "DRUG": {
+      "point": 0.02286880343383879,
+      "ci95": [
+        0.0007127031098604382,
+        0.04554253625337625
+      ]
+    },
+    "FREQUENCY": {
+      "point": 0.010940170940170968,
+      "ci95": [
+        -0.0018206228000524735,
+        0.025999729816728295
+      ]
+    },
+    "ROUTE": {
+      "point": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "ALL": {
+      "point": 0.01211173986152625,
+      "ci95": [
+        0.004006601073329871,
+        0.021953556988473268
+      ]
+    }
+  },
+  "hybrid_minus_lexicon_f1": {
+    "DRUG": {
+      "point": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "FREQUENCY": {
+      "point": 0.008240348560064392,
+      "ci95": [
+        -0.008835652311899308,
+        0.02610866384517949
+      ]
+    },
+    "ROUTE": {
+      "point": 0.1975095354965608,
+      "ci95": [
+        0.13424832654244329,
+        0.2550099341416874
+      ]
+    },
+    "ALL": {
+      "point": 0.06981212593699526,
+      "ci95": [
+        0.04981443693583868,
+        0.08902560851956424
+      ]
+    }
+  },
+  "hybrid_f1_over_20_fold_seeds": {
+    "DRUG": [
+      0.9531013615733738,
+      0.9531013615733738
+    ],
+    "FREQUENCY": [
+      0.9601386481802426,
+      0.9709401709401708
+    ],
+    "ROUTE": [
+      0.9087656529516993,
+      0.9087656529516993
+    ],
+    "ALL": [
+      0.9415692821368948,
+      0.9451523545706371
+    ]
+  }
+}
