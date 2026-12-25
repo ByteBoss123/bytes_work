@@ -1,0 +1,12 @@
+{
+  "python": "3.12.15",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "seed": 42,
+  "model_sha256": "529e5e4494f725ee4603952a87600ae289dfa5fb2b1707bf15c1251398033a71",
+  "source_sha256": {
+    "pbm/formulary.py": "dbc3c1c47e1dace9f354f85d4fbb60a80a0a52ceb84b4e55cea3094c766cfcce",
+    "pbm/monitoring.py": "b98bb48bb49af156e96f0986d23b8284b29e3f08c506f945fa19018c1a864633"
+  }
+}

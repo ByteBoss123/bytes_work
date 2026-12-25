@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+pretrained/
+runs/
+results/*.npz
+results/**/*.npz
+data/
+.pytest_cache/
+.ruff_cache/
+logs/

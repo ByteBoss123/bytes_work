@@ -1,0 +1,10 @@
+.git
+.venv
+__pycache__
+node_modules
+tests
+deploy
+reports/*
+!reports/model.joblib
+!reports/monitoring_reference.json
+*.md

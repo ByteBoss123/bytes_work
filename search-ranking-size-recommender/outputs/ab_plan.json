@@ -1,0 +1,39 @@
+{
+  "baseline_hit_rate_popularity": 0.0366,
+  "treatment_hit_rate_profile_recs": 0.0443,
+  "measured_relative_lift": 0.2104,
+  "users_per_arm_for_80pct_power": 10254,
+  "alpha": 0.05,
+  "power": 0.8,
+  "test": "two-sided two-proportion z-test",
+  "mde_table": [
+    {
+      "users_per_arm": 5000,
+      "mde_absolute": 0.01124,
+      "mde_relative": 0.3072
+    },
+    {
+      "users_per_arm": 10000,
+      "mde_absolute": 0.0078,
+      "mde_relative": 0.2132
+    },
+    {
+      "users_per_arm": 25000,
+      "mde_absolute": 0.00485,
+      "mde_relative": 0.1325
+    },
+    {
+      "users_per_arm": 50000,
+      "mde_absolute": 0.0034,
+      "mde_relative": 0.0929
+    },
+    {
+      "users_per_arm": 100000,
+      "mde_absolute": 0.00239,
+      "mde_relative": 0.0653
+    }
+  ],
+  "guardrail": "expected misfit of recommended items must not rise > 1pp vs control",
+  "randomization_unit": "customer (first visit), sticky assignment",
+  "first_time_users_in_offline_test_window": 13512
+}

@@ -1,0 +1,15 @@
+{
+  "run": "AWS EC2 c7i.2xlarge, us-east-1, Amazon Linux 2023, Python 3.9, 2026-12-06",
+  "note": "Data rebuilt on the instance from the same public sources (sha256 matched data/manifest.json); LTR model retrained there with the instance's library versions.",
+  "elasticsearch_version": "8.15.3",
+  "documents_indexed": 16637,
+  "bulk_index_seconds": 2.79,
+  "test_queries": 216,
+  "retrieval_recall": {"recall@10": 0.2164546084654262, "recall@50": 0.42150163834593285, "recall@100": 0.5103538231870585},
+  "search_latency_ms": {"p50": 5.857955000003301, "p95": 9.347007499997062},
+  "pool_ndcg10": {"es_bm25": 0.90169408631376, "offline_bm25": 0.8998536170689354, "es_bm25_then_ltr": 0.908458856219695},
+  "pool_irrelevant_at4": {"es_bm25": 0.056712962962962965, "es_bm25_then_ltr": 0.056712962962962965},
+  "ltr_vs_es_bm25_ndcg10": {"mean_delta": 0.006764769905934829, "ci95": [-0.0019568459970503247, 0.015842327148223062], "queries_better": 66, "queries_worse": 60, "queries": 216},
+  "spearman_es_vs_offline_bm25_scores": 0.9763616005985593,
+  "ec2_retrained_ltr": {"ndcg10_vs_offline_bm25": 0.9085, "delta_vs_offline_bm25": 0.008605239150759735, "ci95": [0.00019128475068131963, 0.017643755925458214], "best_iteration": 108}
+}

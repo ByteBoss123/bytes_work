@@ -1,62 +1,23 @@
-I have listed all the code that i have used
+# Applied ML and Analytics Projects
 
-project:
-  type: website
-  output-dir: docs
-website:
-  title: "xyz"
-  navbar:
-    left:
-      - text: "Intro"
-        href: Myself.qmd
-      - text: "Projects"
-        href: project.qmd
-      - text: "Content"
-        href: index.qmd
+Five projects on real public data. Each folder has its own README with the data source, method, results and limitations.
 
-format:
-  html:
-    theme: cosmo
-    css: styles.css
-    toc: true
+| Project | Question | Result | Stack |
+|---|---|---|---|
+| [News recommender](news-recommender/) | Can a two-stage model rank news better than popularity, including brand-new articles? | 0.708 AUC vs 0.521 for popularity on held-out readers; 0.679 on articles never seen in training | PyTorch, LightGBM, FastAPI |
+| [Search ranking and size-aware recommendations](search-ranking-size-recommender/) | Does learning-to-rank improve fashion search? | NDCG@10 0.908 vs 0.900 for BM25, a small and uncertain gain | LightGBM, Elasticsearch, AWS |
+| [Prior-authorization forecast](pharmacy-prior-auth-forecast/) | Which Medicare Part D drugs will need prior authorization next year? | 0.995 ROC-AUC on 1.12M pairs, but no better than carrying last year's rule forward at the operating point, so the simpler rule is recommended | scikit-learn, SQL, Docker, AWS Lambda |
+| [Incident process mining](incident-process-mining/) | What slows down IT incident resolution? | Incidents arriving off-hours wait 1.82x as long in queues; the apparent "ping-pong" effect mostly disappears once time at risk is handled | DuckDB SQL, statsmodels |
+| [Speaker-aware speech LLM](speaker-aware-speech-llm/) | Can one model go from audio to transcript and intent? | Training and evaluation code with tests; no results are committed yet | PyTorch, Whisper, Qwen, LoRA, GRPO |
 
-editor: visual
+## Run the tests
 
-#myself.qmd
----
-title: "About Myself"
-author: "Amarnath Reddy Ganta"
-format: html
-editor: visual
----
+The first four projects are tested on every push to `main` (see [`.github/workflows/ci.yml`](.github/workflows/ci.yml)). To run one locally:
 
-Introduction
+```bash
+cd news-recommender
+pip install -r requirements.txt pytest
+python -m pytest -q
+```
 
-Hello Everybody! My name is Amarnath Reddy Ganta and welcome to my website!
-
-I finished my Bachelor of Technology in Computer Science and Engineering from GITAM University in Hyderabad, India. At this moment, I am doing my master's in Data Analytics and Engineering at George Mason University. My career goals include gaining expertise in Big Data and Data analytics, enhancing my career prospects, and becoming well-versed with industry requirements in Big Data - one of the major areas of interest I acquired during my internship this year.
-
-I am versed with Windows OS. I have worked with Google Collab, Jupyter Notebook, Py Torch, Eclipse, and Visual Studio Code.
-
-I have worked on AWS and Natural Language Processing (NLP) Technology during my Undergraduate and internship (during my internship this year).
-
-#Project.qmd
-
----
-title: "About Myself"
-author: "Amarnath Reddy Ganta"
-format: html
-editor: visual
----
-
-To be filled soon
-
-#index.qmd
-
----
-title: "project"
-format: html
-editor: visual
----
-
-To be filled soon
+`incident-process-mining` needs its pipeline run first; the steps are in its README.
