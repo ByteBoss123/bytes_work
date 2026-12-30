@@ -65,3 +65,7 @@ The tests use random tiny models and synthetic tones only to exercise code paths
 * **Speech-LLM GRPO keeps the audio path frozen.** Encoder and projector are fixed, and only a new LoRA on the LLM is trained, so the reference model sees the same audio tokens.
 * **Possible pretraining overlap.** Whisper's and Qwen's pretraining data may overlap public benchmarks such as LibriSpeech. The pretrained ECAPA model was trained on VoxCeleb1 dev + VoxCeleb2 dev; VoxCeleb1-O is its held-out test set.
 * **Different split protocols.** Speech-LLM and SLU numbers use the official SLURP test split, so they are comparable to published SLURP results. Speaker-verification numbers use the speaker-disjoint split above.
+
+## Paired ASR evaluation
+
+See [paired ASR evaluation](PAIRED_ASR.md) for a strict, speaker-aware comparison on matching predictions and a Whisper LoRA adapter evaluator. No new WER is claimed without real model outputs.

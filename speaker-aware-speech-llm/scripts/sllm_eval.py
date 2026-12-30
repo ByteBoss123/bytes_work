@@ -88,6 +88,10 @@ for cond, far in (("headset", False), ("farfield", True)):
     slu = [i for i in its if i["task"] == "slu" and i["id"] in keep]
     p_asr = run(asr)
     results["sets"][f"slurp_test_{cond}_asr"] = wer([i["text"] for i in asr], p_asr, norm)
+    with open(out / f"pred_slurp_test_{cond}_asr.jsonl", "w") as f:
+        for i, t in zip(asr, p_asr):
+            f.write(json.dumps({"id": i["id"], "slurp_id": i["slurp_id"], "farfield": i["farfield"],
+                                "ref": i["text"], "hyp": t}) + "\n")
     p_slu = run(slu)
     parsed = [S.parse_prediction(t) for t in p_slu]
     pred_file = out / f"pred_slurp_test_{cond}_slu.jsonl"
@@ -106,3 +110,4 @@ for cond, far in (("headset", False), ("farfield", True)):
 
 json.dump(results, open(out / "sllm_eval.json", "w"), indent=2)
 print(json.dumps({k: (v.get("wer") if "wer" in v else v["official"].get("intent (scen_act)")) for k, v in results["sets"].items()}, indent=2))
+
