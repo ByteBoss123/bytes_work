@@ -2,10 +2,12 @@
 
 Speaker verification on far-field voice-assistant audio, a speech LLM that maps audio directly to transcripts and intent JSON, and reinforcement learning (GRPO) with a verifiable reward for spoken-language understanding. Everything runs on real public speech data and fits on Kaggle's 2x T4 GPUs.
 
+**Main result:** on 6,797 far-field voice commands, the 3B speech LLM made fewer word errors than Whisper-small without fine-tuning (22.2% vs 28.9%). On clean read speech it did worse (5.6% vs 3.3%). See the [full results and their limits](results/RESULTS.md).
+
 | Component | What it does | Data |
 |---|---|---|
 | **1. Speaker verification** | Pretrained ECAPA-TDNN, cosine and AS-norm scoring, headset vs far-field mic conditions, babble-noise robustness, DDP fine-tuning on held-out-speaker splits | SLURP real recordings (72,395 recordings, 174 speakers), VoxCeleb1-O |
-| **2. Speech LLM** | Frozen Whisper-small encoder, frame-stacking MLP projector, Qwen2.5-0.5B-Instruct with LoRA, multitask ASR + SLU, DDP training | LibriSpeech train-clean-100 / test-clean, SLURP |
+| **2. Speech LLM** | Frozen Whisper-small encoder, frame-stacking MLP projector, Qwen2.5-0.5B or 3B-Instruct with LoRA, multitask ASR + SLU, DDP training | LibriSpeech train-clean-100 / test-clean, SLURP |
 | **3. RL for SLU** | SFT then GRPO (own implementation) with a verifiable reward: JSON format + exact intent + entity F1, k3 KL to the SFT reference. Applied twice: to the end-to-end speech LLM (audio → JSON) and to a text cascade on Whisper transcripts | SLURP audio; Whisper-small transcripts of it |
 | **4. Device-directed speech detection** | Whisper transcript (text) + Whisper encoder (acoustic) classifiers and late fusion. Leave-corpus-out folds score every model against a channel-only and a length-only shortcut probe | SLURP and MInDS-14 (directed), AMI meetings and VoxCeleb1 (non-directed) |
 | **5. Scale** | Same speech LLM at 0.5B / 1.5B / 3B LLM size (same data, steps and global batch), with throughput and peak memory. A runbook repeats the 1→N GPU scaling on 4–8 GPU AWS instances | as above |

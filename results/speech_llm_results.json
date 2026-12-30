@@ -1,0 +1,51 @@
+{
+  "runs": {
+    "whisper_small": {
+      "finetuned": false,
+      "wer": {
+        "slurp_farfield": 0.2892214485939054,
+        "slurp_headset": 0.15680677232011025,
+        "librispeech_test_clean": 0.03344858545530956
+      }
+    },
+    "speech_llm_0.5B": {
+      "steps": 3000,
+      "train_items": 70628,
+      "wer": {
+        "slurp_farfield": 0.2441450402387196,
+        "slurp_headset": 0.14878432916625653,
+        "librispeech_test_clean": 0.08414678408374562
+      },
+      "slu_f1": {
+        "farfield": 0.597392740926485,
+        "headset": 0.6584407456930024
+      }
+    },
+    "speech_llm_3B": {
+      "steps": 6000,
+      "train_items": 79167,
+      "trainable_params_m": 40.42,
+      "train_minutes": 88.6,
+      "gpus": "4x NVIDIA L40S",
+      "wer": {
+        "slurp_farfield": 0.22208156252825753,
+        "slurp_headset": 0.13320700856383502,
+        "librispeech_test_clean": 0.05576037746661827
+      },
+      "slu_f1": {
+        "farfield": 0.6235034543784758,
+        "headset": 0.6846900329111234
+      },
+      "intent_f1": {
+        "farfield": 0.7835809916139473,
+        "headset": 0.8336252189141856
+      }
+    }
+  },
+  "n_utts": {
+    "slurp_farfield": 6797,
+    "slurp_headset": 6281,
+    "librispeech_test_clean": 2611
+  },
+  "normalizer": "Whisper EnglishTextNormalizer"
+}
