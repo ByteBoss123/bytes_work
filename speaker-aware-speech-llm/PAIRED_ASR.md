@@ -48,3 +48,29 @@ Six unit tests check scorer logic; synthetic fixtures are **not** model evaluati
 evidence. No new WER claim is made: the repository does not currently contain the
 trained Whisper-base adapter or its held-out hypotheses. The real inference path
 needs a compatible adapter and accessible audio/models.
+
+## Fresh training if the original adapter is unavailable
+
+The new [GPU notebook](notebooks/06_whisper_lora_train_eval.ipynb) runs an independent
+Whisper-base LoRA experiment from scratch on public LibriSpeech audio. Select an
+available CUDA GPU and enable internet, then Run All. No paid resources are required
+if the free Kaggle quota is available.
+
+- 4,000 training utterances, 256 development utterances, with disjoint speaker IDs;
+  deterministic selection (seed 42) from the full official train-clean-100 split.
+- One fixed training epoch, rank 16, attention query/value LoRA, batch 4 and
+  accumulation 4. Dev loss selects the saved adapter; no official test examples
+  are loaded until training finishes.
+- Official test-clean completeness and speaker disjointness are checked, and
+  both systems decode the same eligible test recordings.
+- Training logs, adapter, split manifests, both hypotheses and aggregate WER
+  are saved under the experiment output directory with data fingerprints.
+- Five new CPU tests validate the split and fingerprint logic. The CUDA training
+  and inference path has **not yet been executed** in the current workspace.
+
+```sh
+bash scripts/run_whisper_experiment.sh /tmp/librispeech /tmp/new_whisper_experiment
+```
+
+The new result may differ from any earlier Whisper experiment. Do not claim a
+performance gain if the paired test does not demonstrate one.
